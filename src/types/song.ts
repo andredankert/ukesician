@@ -76,6 +76,8 @@ export type SongEvent = ChordEvent | NoteEvent;
 export interface Song {
   version: 1;
   id: string;
+  /** Bumped when bundled chart timing is regenerated so stale local edits are dropped */
+  revision?: number;
   title: string;
   artist?: string;
   /** Open-string note names, top→bottom (default GCEA) */

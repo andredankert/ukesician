@@ -6,12 +6,17 @@ function storageKey(songId: string): string {
   return `${PREFIX}${songId}`;
 }
 
-export function loadSongEdit(songId: string): Song | null {
+export function loadSongEdit(songId: string, revision?: number): Song | null {
   try {
     const raw = localStorage.getItem(storageKey(songId));
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Song;
     if (!parsed || parsed.id !== songId || !Array.isArray(parsed.events)) return null;
+    // Bundled chart revision must match. Old saves without revision are stale.
+    if (revision != null && parsed.revision !== revision) {
+      localStorage.removeItem(storageKey(songId));
+      return null;
+    }
     return parsed;
   } catch {
     return null;

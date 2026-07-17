@@ -90,6 +90,27 @@
   letter-spacing: 0.04em;
 }
 
+.menu-import {
+  border-style: dashed;
+  background: linear-gradient(135deg, rgba(232, 168, 56, 0.1), rgba(255, 255, 255, 0.03));
+}
+
+.menu-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.menu-import-error {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 0.88rem;
+  color: #f0a0a0;
+}
+
 .player {
   height: 100%;
   display: grid;

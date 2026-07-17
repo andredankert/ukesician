@@ -218,18 +218,38 @@ export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOp
     const duration = Number.isFinite(audio.duration) ? audio.duration : undefined;
     const target = clamp(rawTarget, 0, duration ?? rawTarget);
 
-    try {
-      audio.playbackRate = clamp(speedRef.current, 0.25, 2);
-      if (forceSeek || Math.abs(audio.currentTime - target) > 0.12) {
-        audio.currentTime = target;
+    const tryPlay = async () => {
+      try {
+        audio.playbackRate = clamp(speedRef.current, 0.25, 2);
+        if (forceSeek || Math.abs(audio.currentTime - target) > 0.12) {
+          audio.currentTime = target;
+        }
+        if (shouldPlay) {
+          if (audio.paused) await audio.play();
+        } else if (!audio.paused) {
+          audio.pause();
+        }
+        return true;
+      } catch {
+        return false;
       }
-      if (shouldPlay) {
-        if (audio.paused) await audio.play();
-      } else if (!audio.paused) {
-        audio.pause();
-      }
-    } catch {
-      // Ignore autoplay / seek failures until the next user gesture.
+    };
+
+    if (await tryPlay()) return;
+
+    // Not ready yet / autoplay blocked — retry once media can play.
+    if (shouldPlay) {
+      await new Promise<void>((resolve) => {
+        const onReady = () => {
+          audio.removeEventListener('canplay', onReady);
+          void tryPlay().finally(resolve);
+        };
+        audio.addEventListener('canplay', onReady);
+        window.setTimeout(() => {
+          audio.removeEventListener('canplay', onReady);
+          void tryPlay().finally(resolve);
+        }, 800);
+      });
     }
   };
 
@@ -249,7 +269,8 @@ export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOp
     void syncFile(timeMs, false, true);
   }, [timeMs, enabled, hasFile, playing, song]);
 
-  // File: soft drift correction while playing
+  // Soft drift correction — also kick-start play if we are supposed to be playing
+  // but the element is still paused (common right after open / unlock).
   useEffect(() => {
     if (!enabled || !playing || !hasFile) return;
     const audio = fileRef.current;
@@ -261,7 +282,10 @@ export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOp
       if (audio.currentTime !== 0) audio.currentTime = 0;
       return;
     }
-    if (audio.paused) return;
+    if (audio.paused) {
+      void syncFile(timeMs, true, true);
+      return;
+    }
     if (Math.abs(audio.currentTime - rawTarget) > 0.18) {
       audio.currentTime = rawTarget;
     }

@@ -111,7 +111,11 @@ The bouncing timing dot lands on chord starts, note starts, and each strum/tap o
 See `src/songs/examples.ts` and `public/songs/*.uke.json`.
 
 **Photograph** (`photograph.uke.json`) was extracted from
-[MunsonCovers’ ukulele lesson](https://www.youtube.com/watch?v=1IKkHFTvc_E):
-on-screen chord/section OCR + Whisper lyric timings for section anchors,
-with the island strum pattern from the intro overlay. Backing audio:
-`public/audio/photograph.mp3`.
+[MunsonCovers’ ukulele lesson](https://www.youtube.com/watch?v=1IKkHFTvc_E).
+See [EXTRACT.md](./EXTRACT.md) for the general YouTube → `.uke.json` tool:
+
+```bash
+python3 scripts/extract_uke.py --preset photograph
+# or any lesson URL:
+python3 scripts/extract_uke.py "https://youtube.com/watch?v=…" --title "…" --install-app
+```

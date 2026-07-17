@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react';
 import type { Song, SongEvent } from '../types/song';
 import {
   eventColor,
-  insertBreakAfterChord,
   patchEvent,
   patchLyric,
   sectionAt,
@@ -19,7 +18,7 @@ export interface FretboardCanvasProps {
   editMode: boolean;
   selected: { kind: 'chord' | 'lyric'; index: number } | null;
   onSelect: (sel: { kind: 'chord' | 'lyric'; index: number } | null) => void;
-  onSongChange: (song: Song) => void;
+  onSongChange: (song: Song, recordUndo?: boolean) => void;
   onSeek: (ms: number) => void;
   /** Tap with little/no drag */
   onTap: () => void;
@@ -91,6 +90,7 @@ export function FretboardCanvas({
     startY: number;
     originTime: number;
     moved: boolean;
+    undoRecorded: boolean;
     target: HitTarget;
     originStart: number;
     originEnd: number;
@@ -337,6 +337,7 @@ export function FretboardCanvas({
         startY: e.clientY,
         originTime: timeRef.current,
         moved: false,
+        undoRecorded: false,
         target,
         originStart,
         originEnd,
@@ -363,21 +364,23 @@ export function FretboardCanvas({
       }
 
       const dMs = dx / PX_PER_MS;
+      const recordUndo = !drag.undoRecorded;
+      drag.undoRecorded = true;
 
       if (drag.target.kind === 'chord') {
         const { index, mode } = drag.target;
         if (mode === 'move') {
           const span = drag.originEnd - drag.originStart;
           const startMs = drag.originStart + dMs;
-          onSongChange(patchEvent(s, index, { startMs, durationMs: span }));
+          onSongChange(patchEvent(s, index, { startMs, durationMs: span }), recordUndo);
         } else if (mode === 'resize-left') {
           const end = drag.originEnd;
           const startMs = Math.min(drag.originStart + dMs, end - 80);
-          onSongChange(patchEvent(s, index, { startMs, durationMs: end - startMs }));
+          onSongChange(patchEvent(s, index, { startMs, durationMs: end - startMs }), recordUndo);
         } else {
           const start = drag.originStart;
           const durationMs = Math.max(80, drag.originEnd + dMs - start);
-          onSongChange(patchEvent(s, index, { startMs: start, durationMs }));
+          onSongChange(patchEvent(s, index, { startMs: start, durationMs }), recordUndo);
         }
       }
 
@@ -386,15 +389,15 @@ export function FretboardCanvas({
         if (mode === 'move') {
           const span = drag.originEnd - drag.originStart;
           const startMs = drag.originStart + dMs;
-          onSongChange(patchLyric(s, index, { startMs, endMs: startMs + span }));
+          onSongChange(patchLyric(s, index, { startMs, endMs: startMs + span }), recordUndo);
         } else if (mode === 'resize-left') {
           const endMs = drag.originEnd;
           const startMs = Math.min(drag.originStart + dMs, endMs - 40);
-          onSongChange(patchLyric(s, index, { startMs, endMs }));
+          onSongChange(patchLyric(s, index, { startMs, endMs }), recordUndo);
         } else {
           const startMs = drag.originStart;
           const endMs = Math.max(startMs + 40, drag.originEnd + dMs);
-          onSongChange(patchLyric(s, index, { startMs, endMs }));
+          onSongChange(patchLyric(s, index, { startMs, endMs }), recordUndo);
         }
       }
     };
@@ -432,17 +435,6 @@ export function FretboardCanvas({
       style={{ touchAction: 'none' }}
     />
   );
-}
-
-export function useInsertBreak(
-  song: Song,
-  selected: { kind: 'chord' | 'lyric'; index: number } | null,
-  onSongChange: (s: Song) => void,
-) {
-  return () => {
-    if (!selected || selected.kind !== 'chord') return;
-    onSongChange(insertBreakAfterChord(song, selected.index, 500));
-  };
 }
 
 function drawLyricLane(

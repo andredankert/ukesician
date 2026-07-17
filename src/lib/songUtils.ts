@@ -11,8 +11,67 @@ const DEFAULT_COLORS = [
   '#C47AD0',
 ];
 
+/**
+ * Stable chord-label → color map (keys are normalizeChordLabel output).
+ * Common uke chords share the palette used by bundled practice songs.
+ */
+const CHORD_COLORS: Record<string, string> = {
+  c: '#3D9B6E',
+  g: '#4A7BC8',
+  am: '#C45C8A',
+  f: '#E07A3D',
+  em: '#E8A838',
+  dm: '#5BA3E0',
+  d: '#7BC67E',
+  a: '#C47AD0',
+  e: '#3D9B6E',
+  bm: '#4A7BC8',
+  b: '#E07A3D',
+  gm: '#C45C8A',
+  g7: '#4A7BC8',
+  c7: '#3D9B6E',
+  d7: '#7BC67E',
+  a7: '#C47AD0',
+  e7: '#E8A838',
+  f7: '#E07A3D',
+  bb: '#5BA3E0',
+  'b♭': '#5BA3E0',
+  cm: '#7BC67E',
+  fm: '#C47AD0',
+  'c#m': '#E8A838',
+  'f#m': '#5BA3E0',
+  'g#m': '#C45C8A',
+};
+
+/** Normalize chord labels so Am / am / AM map to the same color key. */
+export function normalizeChordLabel(label: string): string {
+  const trimmed = label.trim();
+  if (!trimmed) return '';
+  const match = trimmed.match(/^([A-Ga-g])([#b♯♭]?)(.*)$/u);
+  if (!match) return trimmed.toLowerCase();
+  const root = match[1].toUpperCase();
+  const accidental = match[2].replace('♯', '#').replace('♭', 'b');
+  const quality = match[3].toLowerCase();
+  return `${root}${accidental}${quality}`.toLowerCase();
+}
+
+function hashChordKey(key: string): number {
+  let h = 0;
+  for (let i = 0; i < key.length; i++) {
+    h = (h * 31 + key.charCodeAt(i)) | 0;
+  }
+  return Math.abs(h);
+}
+
+export function chordColor(label: string): string {
+  const key = normalizeChordLabel(label);
+  if (!key) return DEFAULT_COLORS[0];
+  return CHORD_COLORS[key] ?? DEFAULT_COLORS[hashChordKey(key) % DEFAULT_COLORS.length];
+}
+
 export function eventColor(event: SongEvent, index: number): string {
   if (event.color) return event.color;
+  if (event.type === 'chord') return chordColor(event.label);
   return DEFAULT_COLORS[index % DEFAULT_COLORS.length];
 }
 

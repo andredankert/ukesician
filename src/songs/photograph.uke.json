@@ -1,26 +1,21 @@
 {
   "version": 1,
   "id": "photograph-uke-c",
+  "revision": 2,
   "title": "Photograph",
-  "artist": "Ed Sheeran \u00b7 MunsonCovers uke lesson (C)",
   "tuning": [
     "G",
     "C",
     "E",
     "A"
   ],
-  "bpm": 110,
+  "bpm": 110.0,
   "timeSignature": [
     4,
     4
   ],
-  "durationMs": 245945,
+  "durationMs": 245946,
   "prerollMs": 4364,
-  "audio": {
-    "src": "/audio/photograph.mp3",
-    "offsetMs": 0,
-    "volume": 0.9
-  },
   "sections": [
     {
       "id": "intro",
@@ -35,32 +30,32 @@
     {
       "id": "pre1",
       "name": "Pre-Chorus",
-      "startMs": 52000
+      "startMs": 51980
     },
     {
       "id": "chorus1",
       "name": "Chorus 1",
-      "startMs": 68000
+      "startMs": 67120
     },
     {
       "id": "verse2",
       "name": "Verse 2",
-      "startMs": 88000
+      "startMs": 87660
     },
     {
       "id": "pre2",
       "name": "Pre-Chorus",
-      "startMs": 121300
+      "startMs": 122350
     },
     {
       "id": "chorus2",
       "name": "Chorus 2",
-      "startMs": 138000
+      "startMs": 136720
     },
     {
       "id": "bridge",
       "name": "Bridge",
-      "startMs": 154000
+      "startMs": 153570
     },
     {
       "id": "chorus3",
@@ -70,590 +65,1910 @@
     {
       "id": "outro",
       "name": "Outro",
-      "startMs": 237200
+      "startMs": 234320
     }
   ],
   "lyrics": [
     {
       "startMs": 17300,
-      "endMs": 19469,
-      "text": "Loving can hurt",
+      "endMs": 18220,
+      "text": "Loving",
       "sectionId": "verse1"
     },
     {
-      "startMs": 19469,
-      "endMs": 21638,
-      "text": "Loving can hurt",
+      "startMs": 18460,
+      "endMs": 18680,
+      "text": "can",
       "sectionId": "verse1"
     },
     {
-      "startMs": 21638,
-      "endMs": 23807,
+      "startMs": 18680,
+      "endMs": 19040,
+      "text": "hurt",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 19860,
+      "endMs": 22260,
+      "text": "Loving",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 22620,
+      "endMs": 22860,
+      "text": "can",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 22860,
+      "endMs": 23240,
+      "text": "hurt",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 23240,
+      "endMs": 24400,
       "text": "sometimes",
       "sectionId": "verse1"
     },
     {
-      "startMs": 23806,
-      "endMs": 25975,
-      "text": "But it's the",
+      "startMs": 25060,
+      "endMs": 26500,
+      "text": "But",
       "sectionId": "verse1"
     },
     {
-      "startMs": 25975,
-      "endMs": 28144,
-      "text": "only thing",
+      "startMs": 26500,
+      "endMs": 26840,
+      "text": "it's",
       "sectionId": "verse1"
     },
     {
-      "startMs": 28144,
-      "endMs": 30313,
-      "text": "that I know",
+      "startMs": 26840,
+      "endMs": 26980,
+      "text": "the",
       "sectionId": "verse1"
     },
     {
-      "startMs": 30312,
-      "endMs": 32481,
-      "text": "When it gets",
+      "startMs": 26980,
+      "endMs": 27620,
+      "text": "only",
       "sectionId": "verse1"
     },
     {
-      "startMs": 32481,
-      "endMs": 34650,
+      "startMs": 27620,
+      "endMs": 28320,
+      "text": "thing",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 28320,
+      "endMs": 29160,
+      "text": "that",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 29160,
+      "endMs": 29520,
+      "text": "I",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 29520,
+      "endMs": 29980,
+      "text": "know",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 33960,
+      "endMs": 34800,
+      "text": "When",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 34800,
+      "endMs": 35040,
+      "text": "it",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 35040,
+      "endMs": 35340,
+      "text": "gets",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 35340,
+      "endMs": 35700,
+      "text": "Hard",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 38160,
+      "endMs": 38860,
+      "text": "You",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 38980,
+      "endMs": 39100,
+      "text": "know",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 39100,
+      "endMs": 39220,
+      "text": "it",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 39220,
+      "endMs": 39340,
+      "text": "can",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 39340,
+      "endMs": 39460,
+      "text": "get",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 39460,
+      "endMs": 39610,
       "text": "hard",
       "sectionId": "verse1"
     },
     {
-      "startMs": 34650,
-      "endMs": 36819,
-      "text": "You know it can get",
+      "startMs": 39740,
+      "endMs": 41080,
+      "text": "sometimes",
       "sectionId": "verse1"
     },
     {
-      "startMs": 36819,
-      "endMs": 38988,
-      "text": "hard sometimes",
+      "startMs": 41840,
+      "endMs": 43080,
+      "text": "It",
       "sectionId": "verse1"
     },
     {
-      "startMs": 38988,
-      "endMs": 41157,
-      "text": "It is the",
+      "startMs": 43080,
+      "endMs": 43300,
+      "text": "is",
       "sectionId": "verse1"
     },
     {
-      "startMs": 41156,
-      "endMs": 43325,
-      "text": "only thing",
+      "startMs": 43300,
+      "endMs": 43520,
+      "text": "the",
       "sectionId": "verse1"
     },
     {
-      "startMs": 43325,
-      "endMs": 45494,
-      "text": "that makes us",
+      "startMs": 43520,
+      "endMs": 44260,
+      "text": "only",
       "sectionId": "verse1"
     },
     {
-      "startMs": 45494,
-      "endMs": 47663,
-      "text": "feel alive",
+      "startMs": 44260,
+      "endMs": 44920,
+      "text": "thing",
       "sectionId": "verse1"
     },
     {
-      "startMs": 52000,
-      "endMs": 54000,
-      "text": "We keep this love in a",
+      "startMs": 44920,
+      "endMs": 45840,
+      "text": "that",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 45840,
+      "endMs": 46240,
+      "text": "makes",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 46240,
+      "endMs": 46460,
+      "text": "us",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 46460,
+      "endMs": 46880,
+      "text": "feel",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 46880,
+      "endMs": 51980,
+      "text": "alive",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 51980,
+      "endMs": 52480,
+      "text": "We",
       "sectionId": "pre1"
     },
     {
-      "startMs": 54000,
-      "endMs": 56000,
+      "startMs": 52480,
+      "endMs": 52740,
+      "text": "keep",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 52740,
+      "endMs": 53020,
+      "text": "this",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 53020,
+      "endMs": 53340,
+      "text": "love",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 53340,
+      "endMs": 53640,
+      "text": "in",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 53640,
+      "endMs": 53760,
+      "text": "a",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 53760,
+      "endMs": 54500,
       "text": "photograph",
       "sectionId": "pre1"
     },
     {
-      "startMs": 56000,
-      "endMs": 58000,
-      "text": "We made these memories",
+      "startMs": 56440,
+      "endMs": 56620,
+      "text": "We",
       "sectionId": "pre1"
     },
     {
-      "startMs": 58000,
-      "endMs": 60000,
-      "text": "for ourselves",
+      "startMs": 56620,
+      "endMs": 56820,
+      "text": "made",
       "sectionId": "pre1"
     },
     {
-      "startMs": 60000,
-      "endMs": 62000,
-      "text": "Where our eyes are never",
+      "startMs": 56820,
+      "endMs": 57180,
+      "text": "these",
       "sectionId": "pre1"
     },
     {
-      "startMs": 62000,
-      "endMs": 64000,
+      "startMs": 57180,
+      "endMs": 57620,
+      "text": "memories",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 57620,
+      "endMs": 58180,
+      "text": "for",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 58180,
+      "endMs": 58620,
+      "text": "ourselves",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60040,
+      "endMs": 60100,
+      "text": "Where",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60100,
+      "endMs": 60220,
+      "text": "our",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60220,
+      "endMs": 60660,
+      "text": "eyes",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60660,
+      "endMs": 60800,
+      "text": "are",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60800,
+      "endMs": 60980,
+      "text": "never",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60980,
+      "endMs": 61580,
       "text": "closing",
       "sectionId": "pre1"
     },
     {
-      "startMs": 64000,
-      "endMs": 66000,
-      "text": "Hearts are never broken and",
+      "startMs": 62220,
+      "endMs": 62560,
+      "text": "Hearts",
       "sectionId": "pre1"
     },
     {
-      "startMs": 66000,
-      "endMs": 68000,
-      "text": "time's forever frozen still",
+      "startMs": 62560,
+      "endMs": 62860,
+      "text": "are",
       "sectionId": "pre1"
     },
     {
-      "startMs": 68000,
-      "endMs": 70000,
-      "text": "So you can keep me",
+      "startMs": 62860,
+      "endMs": 63080,
+      "text": "never",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 63080,
+      "endMs": 63620,
+      "text": "broken",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 63950,
+      "endMs": 64100,
+      "text": "And",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 64100,
+      "endMs": 64560,
+      "text": "times",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 64560,
+      "endMs": 64600,
+      "text": "are",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 64560,
+      "endMs": 64940,
+      "text": "forever",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 64940,
+      "endMs": 65700,
+      "text": "frozen",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 65700,
+      "endMs": 66300,
+      "text": "still",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 67120,
+      "endMs": 67760,
+      "text": "So",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 70000,
-      "endMs": 72000,
-      "text": "inside the pocket of your",
+      "startMs": 67760,
+      "endMs": 68060,
+      "text": "you",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 72000,
-      "endMs": 74000,
-      "text": "ripped jeans",
+      "startMs": 68060,
+      "endMs": 68280,
+      "text": "can",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 74000,
-      "endMs": 76000,
-      "text": "Holdin' me closer 'til our",
+      "startMs": 68280,
+      "endMs": 68600,
+      "text": "keep",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 76000,
-      "endMs": 78000,
-      "text": "eyes meet",
+      "startMs": 68600,
+      "endMs": 69620,
+      "text": "me",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 78000,
-      "endMs": 80000,
-      "text": "You won't ever be",
+      "startMs": 69620,
+      "endMs": 70720,
+      "text": "inside",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 80000,
-      "endMs": 82000,
+      "startMs": 70720,
+      "endMs": 71140,
+      "text": "the",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 71140,
+      "endMs": 71680,
+      "text": "pocket",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 71680,
+      "endMs": 72300,
+      "text": "of",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 72300,
+      "endMs": 72500,
+      "text": "your",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 72500,
+      "endMs": 72820,
+      "text": "ripped",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 72820,
+      "endMs": 73700,
+      "text": "jeans",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 74400,
+      "endMs": 74940,
+      "text": "Holdin'",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 74940,
+      "endMs": 75260,
+      "text": "me",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 75260,
+      "endMs": 75660,
+      "text": "closer",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 75660,
+      "endMs": 76060,
+      "text": "'til",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 76060,
+      "endMs": 76640,
+      "text": "our",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 76640,
+      "endMs": 77020,
+      "text": "eyes",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 77020,
+      "endMs": 77820,
+      "text": "meet",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 77820,
+      "endMs": 78840,
+      "text": "You",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 78840,
+      "endMs": 79480,
+      "text": "won't",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 79480,
+      "endMs": 79780,
+      "text": "ever",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 79780,
+      "endMs": 80460,
+      "text": "be",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 80460,
+      "endMs": 80900,
       "text": "alone",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 84000,
-      "endMs": 86000,
-      "text": "Wait for me to",
+      "startMs": 82730,
+      "endMs": 82880,
+      "text": "Wait",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 86000,
-      "endMs": 88000,
-      "text": "come home",
+      "startMs": 82880,
+      "endMs": 83180,
+      "text": "for",
       "sectionId": "chorus1"
     },
     {
-      "startMs": 88000,
-      "endMs": 90081,
-      "text": "Loving can heal",
+      "startMs": 83180,
+      "endMs": 83220,
+      "text": "me",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 83180,
+      "endMs": 83940,
+      "text": "to",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 83940,
+      "endMs": 84260,
+      "text": "come",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 84260,
+      "endMs": 85040,
+      "text": "home",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 87660,
+      "endMs": 88160,
+      "text": "Loving",
       "sectionId": "verse2"
     },
     {
-      "startMs": 90081,
-      "endMs": 92162,
-      "text": "Loving can mend",
+      "startMs": 88320,
+      "endMs": 88620,
+      "text": "can",
       "sectionId": "verse2"
     },
     {
-      "startMs": 92162,
-      "endMs": 94243,
-      "text": "your soul",
+      "startMs": 88620,
+      "endMs": 89020,
+      "text": "heal",
       "sectionId": "verse2"
     },
     {
-      "startMs": 94244,
-      "endMs": 96325,
-      "text": "And it's the",
+      "startMs": 90240,
+      "endMs": 92180,
+      "text": "Loving",
       "sectionId": "verse2"
     },
     {
-      "startMs": 96325,
-      "endMs": 98406,
-      "text": "only thing",
+      "startMs": 92420,
+      "endMs": 92680,
+      "text": "can",
       "sectionId": "verse2"
     },
     {
-      "startMs": 98406,
-      "endMs": 100487,
-      "text": "that I know",
+      "startMs": 92680,
+      "endMs": 93060,
+      "text": "mend",
       "sectionId": "verse2"
     },
     {
-      "startMs": 100488,
-      "endMs": 102569,
-      "text": "I swear it will get",
+      "startMs": 93060,
+      "endMs": 93660,
+      "text": "your",
       "sectionId": "verse2"
     },
     {
-      "startMs": 102569,
-      "endMs": 104650,
+      "startMs": 93660,
+      "endMs": 94260,
+      "text": "soul",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 96080,
+      "endMs": 96260,
+      "text": "And",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 96260,
+      "endMs": 96560,
+      "text": "it's",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 96560,
+      "endMs": 96720,
+      "text": "the",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 96720,
+      "endMs": 97200,
+      "text": "only",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 97200,
+      "endMs": 98040,
+      "text": "thing",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 98040,
+      "endMs": 98840,
+      "text": "that",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 98840,
+      "endMs": 99360,
+      "text": "I",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 99360,
+      "endMs": 99860,
+      "text": "know",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 103220,
+      "endMs": 104180,
+      "text": "I",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104180,
+      "endMs": 104460,
+      "text": "swear",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104460,
+      "endMs": 104740,
+      "text": "it",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104740,
+      "endMs": 104820,
+      "text": "will",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104900,
+      "endMs": 104980,
+      "text": "get",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104980,
+      "endMs": 105540,
       "text": "easier",
       "sectionId": "verse2"
     },
     {
-      "startMs": 104650,
-      "endMs": 106731,
-      "text": "Remember that with every",
+      "startMs": 105800,
+      "endMs": 107520,
+      "text": "Remember",
       "sectionId": "verse2"
     },
     {
-      "startMs": 106731,
-      "endMs": 108812,
-      "text": "piece of ya",
+      "startMs": 107520,
+      "endMs": 108000,
+      "text": "that",
       "sectionId": "verse2"
     },
     {
-      "startMs": 108812,
-      "endMs": 110893,
-      "text": "And it's the",
+      "startMs": 108000,
+      "endMs": 108240,
+      "text": "with",
       "sectionId": "verse2"
     },
     {
-      "startMs": 110894,
-      "endMs": 112975,
-      "text": "only thing",
+      "startMs": 108240,
+      "endMs": 108520,
+      "text": "every",
       "sectionId": "verse2"
     },
     {
-      "startMs": 112975,
-      "endMs": 115056,
-      "text": "we take with us",
+      "startMs": 108520,
+      "endMs": 109620,
+      "text": "piece",
       "sectionId": "verse2"
     },
     {
-      "startMs": 115056,
-      "endMs": 117137,
-      "text": "when we die",
+      "startMs": 109620,
+      "endMs": 110060,
+      "text": "of",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 110060,
+      "endMs": 110700,
+      "text": "ya",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 111440,
+      "endMs": 112640,
+      "text": "And",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 112640,
+      "endMs": 112960,
+      "text": "it's",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 112960,
+      "endMs": 113100,
+      "text": "the",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 113100,
+      "endMs": 113660,
+      "text": "only",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 113660,
+      "endMs": 114460,
+      "text": "thing",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 115290,
+      "endMs": 115440,
+      "text": "we",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 115440,
+      "endMs": 115720,
+      "text": "take",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 115980,
+      "endMs": 116440,
+      "text": "with",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 116440,
+      "endMs": 116980,
+      "text": "us",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 121150,
+      "endMs": 121300,
+      "text": "when",
       "sectionId": "verse2"
     },
     {
       "startMs": 121300,
-      "endMs": 123388,
-      "text": "We keep this love in a",
+      "endMs": 121340,
+      "text": "we",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 121300,
+      "endMs": 122220,
+      "text": "We",
       "sectionId": "pre2"
     },
     {
-      "startMs": 123388,
-      "endMs": 125476,
+      "startMs": 122220,
+      "endMs": 122340,
+      "text": "keep",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 122340,
+      "endMs": 122600,
+      "text": "this",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 122600,
+      "endMs": 122860,
+      "text": "love",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 122860,
+      "endMs": 123180,
+      "text": "in",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 123180,
+      "endMs": 123340,
+      "text": "a",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 123340,
+      "endMs": 123680,
       "text": "photograph",
       "sectionId": "pre2"
     },
     {
-      "startMs": 125475,
-      "endMs": 127563,
-      "text": "We made these memories",
+      "startMs": 124940,
+      "endMs": 126100,
+      "text": "We",
       "sectionId": "pre2"
     },
     {
-      "startMs": 127562,
-      "endMs": 129650,
-      "text": "for ourselves",
+      "startMs": 126100,
+      "endMs": 126320,
+      "text": "made",
       "sectionId": "pre2"
     },
     {
-      "startMs": 129650,
-      "endMs": 131738,
-      "text": "Where our eyes are never",
+      "startMs": 126320,
+      "endMs": 126600,
+      "text": "these",
       "sectionId": "pre2"
     },
     {
-      "startMs": 131738,
-      "endMs": 133826,
+      "startMs": 126600,
+      "endMs": 127100,
+      "text": "memories",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 127100,
+      "endMs": 127560,
+      "text": "for",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 127560,
+      "endMs": 128280,
+      "text": "ourselves",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 129200,
+      "endMs": 129380,
+      "text": "Where",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 129380,
+      "endMs": 129580,
+      "text": "our",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 129580,
+      "endMs": 130040,
+      "text": "eyes",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 130040,
+      "endMs": 130240,
+      "text": "are",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 130240,
+      "endMs": 130440,
+      "text": "never",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 130440,
+      "endMs": 130940,
       "text": "closing",
       "sectionId": "pre2"
     },
     {
-      "startMs": 133825,
-      "endMs": 135913,
-      "text": "Hearts are never broken and",
+      "startMs": 131320,
+      "endMs": 131720,
+      "text": "Hearts",
       "sectionId": "pre2"
     },
     {
-      "startMs": 135912,
-      "endMs": 138000,
-      "text": "time's forever frozen still",
+      "startMs": 131720,
+      "endMs": 132260,
+      "text": "are",
       "sectionId": "pre2"
     },
     {
-      "startMs": 138000,
-      "endMs": 140000,
-      "text": "So you can keep me",
+      "startMs": 132260,
+      "endMs": 132500,
+      "text": "never",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 132500,
+      "endMs": 133060,
+      "text": "broken",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 133350,
+      "endMs": 133500,
+      "text": "And",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 133500,
+      "endMs": 134040,
+      "text": "times",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 134040,
+      "endMs": 134080,
+      "text": "are",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 134040,
+      "endMs": 134400,
+      "text": "forever",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 134400,
+      "endMs": 135100,
+      "text": "frozen",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 135100,
+      "endMs": 135820,
+      "text": "still",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 136720,
+      "endMs": 137280,
+      "text": "So",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 140000,
+      "startMs": 137280,
+      "endMs": 137580,
+      "text": "you",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 137580,
+      "endMs": 137800,
+      "text": "can",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 137800,
+      "endMs": 138120,
+      "text": "keep",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 138120,
+      "endMs": 139160,
+      "text": "me",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 139160,
+      "endMs": 140180,
+      "text": "inside",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 140180,
+      "endMs": 140640,
+      "text": "the",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 140640,
+      "endMs": 141100,
+      "text": "pocket",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 141100,
+      "endMs": 141820,
+      "text": "of",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 141820,
       "endMs": 142000,
-      "text": "inside the pocket of your",
+      "text": "your",
       "sectionId": "chorus2"
     },
     {
       "startMs": 142000,
-      "endMs": 144000,
-      "text": "ripped jeans",
+      "endMs": 142320,
+      "text": "ripped",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 144000,
-      "endMs": 146000,
-      "text": "Holdin' me closer 'til our",
+      "startMs": 142320,
+      "endMs": 143220,
+      "text": "jeans",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 146000,
-      "endMs": 148000,
-      "text": "eyes meet",
+      "startMs": 143840,
+      "endMs": 144360,
+      "text": "Holdin'",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 148000,
-      "endMs": 150000,
-      "text": "You won't ever be",
+      "startMs": 144360,
+      "endMs": 144740,
+      "text": "me",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 150000,
-      "endMs": 152000,
+      "startMs": 144740,
+      "endMs": 145100,
+      "text": "closer",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 145100,
+      "endMs": 145540,
+      "text": "'til",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 145540,
+      "endMs": 146120,
+      "text": "our",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 146120,
+      "endMs": 146600,
+      "text": "eyes",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 146600,
+      "endMs": 147320,
+      "text": "meet",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 147480,
+      "endMs": 148460,
+      "text": "You",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 148460,
+      "endMs": 148960,
+      "text": "won't",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 148960,
+      "endMs": 149280,
+      "text": "ever",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 149280,
+      "endMs": 149940,
+      "text": "be",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 149940,
+      "endMs": 150600,
       "text": "alone",
       "sectionId": "chorus2"
     },
     {
-      "startMs": 152000,
-      "endMs": 154000,
-      "text": "Wait for me to come home",
-      "sectionId": "chorus2"
-    },
-    {
-      "startMs": 154000,
-      "endMs": 156286,
-      "text": "And if you hurt me",
+      "startMs": 153570,
+      "endMs": 153720,
+      "text": "And",
       "sectionId": "bridge"
     },
     {
-      "startMs": 156286,
-      "endMs": 158572,
-      "text": "well that's okay baby",
+      "startMs": 153720,
+      "endMs": 153980,
+      "text": "if",
       "sectionId": "bridge"
     },
     {
-      "startMs": 158571,
-      "endMs": 160857,
-      "text": "Only words bleed",
+      "startMs": 153980,
+      "endMs": 154240,
+      "text": "you",
       "sectionId": "bridge"
     },
     {
-      "startMs": 160857,
-      "endMs": 163143,
-      "text": "inside these pages",
+      "startMs": 154240,
+      "endMs": 154580,
+      "text": "hurt",
       "sectionId": "bridge"
     },
     {
-      "startMs": 163143,
-      "endMs": 165429,
-      "text": "you just hold me",
+      "startMs": 154580,
+      "endMs": 155440,
+      "text": "me",
       "sectionId": "bridge"
     },
     {
-      "startMs": 165429,
-      "endMs": 167715,
-      "text": "And I won't ever",
+      "startMs": 155970,
+      "endMs": 156120,
+      "text": "well",
       "sectionId": "bridge"
     },
     {
-      "startMs": 167714,
-      "endMs": 170000,
-      "text": "let you go",
+      "startMs": 156120,
+      "endMs": 156580,
+      "text": "that's",
       "sectionId": "bridge"
     },
     {
-      "startMs": 172286,
-      "endMs": 174572,
-      "text": "Wait for me to",
+      "startMs": 156580,
+      "endMs": 156760,
+      "text": "okay",
       "sectionId": "bridge"
     },
     {
-      "startMs": 174571,
-      "endMs": 176857,
-      "text": "come home",
+      "startMs": 156760,
+      "endMs": 157280,
+      "text": "baby",
       "sectionId": "bridge"
     },
     {
-      "startMs": 176857,
-      "endMs": 179143,
-      "text": "Wait for me to",
+      "startMs": 157830,
+      "endMs": 157980,
+      "text": "Only",
       "sectionId": "bridge"
     },
     {
-      "startMs": 179143,
-      "endMs": 181429,
-      "text": "come home",
+      "startMs": 157980,
+      "endMs": 158700,
+      "text": "words",
       "sectionId": "bridge"
     },
     {
-      "startMs": 181429,
-      "endMs": 183715,
-      "text": "Wait for me to",
+      "startMs": 158700,
+      "endMs": 159500,
+      "text": "bleed",
       "sectionId": "bridge"
     },
     {
-      "startMs": 183714,
+      "startMs": 159500,
+      "endMs": 160640,
+      "text": "inside",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 160640,
+      "endMs": 161000,
+      "text": "these",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 161000,
+      "endMs": 161340,
+      "text": "pages",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 161340,
+      "endMs": 162040,
+      "text": "you",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 162040,
+      "endMs": 162300,
+      "text": "just",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 162300,
+      "endMs": 162700,
+      "text": "hold",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 162700,
+      "endMs": 163460,
+      "text": "me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 164120,
+      "endMs": 164420,
+      "text": "And",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 164420,
+      "endMs": 164600,
+      "text": "I",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 164600,
+      "endMs": 165120,
+      "text": "won't",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 165120,
+      "endMs": 165520,
+      "text": "ever",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 165520,
+      "endMs": 166120,
+      "text": "let",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 166120,
+      "endMs": 166280,
+      "text": "you",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 166280,
+      "endMs": 166700,
+      "text": "go",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 171660,
+      "endMs": 172620,
+      "text": "Wait",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 172620,
+      "endMs": 172920,
+      "text": "for",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 172920,
+      "endMs": 173420,
+      "text": "me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 173420,
+      "endMs": 173600,
+      "text": "to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 173600,
+      "endMs": 174000,
+      "text": "come",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 174000,
+      "endMs": 174480,
+      "text": "home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 175020,
+      "endMs": 175120,
+      "text": "Wait",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 175120,
+      "endMs": 176980,
+      "text": "for",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 176980,
+      "endMs": 177460,
+      "text": "me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 177460,
+      "endMs": 177620,
+      "text": "to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 177620,
+      "endMs": 178100,
+      "text": "come",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 178100,
+      "endMs": 178560,
+      "text": "home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 179060,
+      "endMs": 180660,
+      "text": "Wait",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 180660,
+      "endMs": 181000,
+      "text": "for",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 181000,
+      "endMs": 181480,
+      "text": "me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 181480,
+      "endMs": 181600,
+      "text": "to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 181600,
       "endMs": 186000,
-      "text": "come home",
+      "text": "come",
       "sectionId": "bridge"
     },
     {
       "startMs": 186000,
-      "endMs": 188226,
-      "text": "Oh you can fit me",
+      "endMs": 186359,
+      "text": "Oh",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 188226,
-      "endMs": 190452,
-      "text": "inside the necklace you got",
+      "startMs": 186359,
+      "endMs": 186718,
+      "text": "you",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 190452,
-      "endMs": 192678,
-      "text": "when you were sixteen",
+      "startMs": 186718,
+      "endMs": 187076,
+      "text": "can",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 192678,
-      "endMs": 194904,
-      "text": "Next to your heartbeat",
+      "startMs": 187076,
+      "endMs": 187435,
+      "text": "fit",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 194904,
-      "endMs": 197130,
-      "text": "where I should be",
+      "startMs": 187435,
+      "endMs": 187794,
+      "text": "me",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 197130,
-      "endMs": 199356,
-      "text": "Keep it deep within",
+      "startMs": 187794,
+      "endMs": 188152,
+      "text": "inside",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 199357,
-      "endMs": 201583,
-      "text": "your soul",
+      "startMs": 188152,
+      "endMs": 188511,
+      "text": "the",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 203809,
-      "endMs": 206035,
-      "text": "And if you hurt me",
+      "startMs": 188511,
+      "endMs": 188870,
+      "text": "necklace",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 206035,
-      "endMs": 208261,
-      "text": "well that's okay baby",
+      "startMs": 188870,
+      "endMs": 189229,
+      "text": "you",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 208261,
-      "endMs": 210487,
-      "text": "Only words bleed",
+      "startMs": 189229,
+      "endMs": 189588,
+      "text": "got",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 210487,
-      "endMs": 212713,
-      "text": "inside these pages",
+      "startMs": 189588,
+      "endMs": 190036,
+      "text": "when",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 212713,
-      "endMs": 214939,
-      "text": "you just hold me",
+      "startMs": 190036,
+      "endMs": 190484,
+      "text": "you",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 214939,
-      "endMs": 217165,
-      "text": "I won't ever let you go",
+      "startMs": 190484,
+      "endMs": 190933,
+      "text": "were",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 219391,
-      "endMs": 221617,
-      "text": "When I'm away I will",
+      "startMs": 190933,
+      "endMs": 191381,
+      "text": "sixteen",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 221617,
-      "endMs": 223843,
-      "text": "remember how you kissed me",
+      "startMs": 191381,
+      "endMs": 191830,
+      "text": "Next",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 223843,
-      "endMs": 226069,
-      "text": "under the lamppost",
+      "startMs": 191830,
+      "endMs": 192278,
+      "text": "to",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 226070,
-      "endMs": 228296,
-      "text": "Back on Sixth Street",
+      "startMs": 192278,
+      "endMs": 192727,
+      "text": "your",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 228296,
-      "endMs": 230522,
-      "text": "hearing you whisper",
+      "startMs": 192727,
+      "endMs": 193175,
+      "text": "heartbeat",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 230522,
-      "endMs": 232748,
-      "text": "through the phone",
+      "startMs": 193175,
+      "endMs": 193623,
+      "text": "where",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 232748,
-      "endMs": 234974,
-      "text": "Wait for me to",
+      "startMs": 193623,
+      "endMs": 194072,
+      "text": "I",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 234974,
-      "endMs": 237200,
-      "text": "come home",
+      "startMs": 194072,
+      "endMs": 194520,
+      "text": "should",
       "sectionId": "chorus3"
     },
     {
-      "startMs": 237200,
-      "endMs": 238949,
-      "text": "Wait for me to",
+      "startMs": 194520,
+      "endMs": 194969,
+      "text": "be",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 194969,
+      "endMs": 195417,
+      "text": "Keep",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 195417,
+      "endMs": 195866,
+      "text": "it",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 195866,
+      "endMs": 196314,
+      "text": "deep",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 196314,
+      "endMs": 196762,
+      "text": "within",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 196762,
+      "endMs": 197659,
+      "text": "your",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 197659,
+      "endMs": 198556,
+      "text": "soul",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 200380,
+      "endMs": 200420,
+      "text": "home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 200380,
+      "endMs": 202200,
+      "text": "And",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 202200,
+      "endMs": 202420,
+      "text": "if",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 202420,
+      "endMs": 202580,
+      "text": "you",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 202580,
+      "endMs": 203080,
+      "text": "hurt",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 203080,
+      "endMs": 203740,
+      "text": "me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 204330,
+      "endMs": 204480,
+      "text": "well",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 204480,
+      "endMs": 204940,
+      "text": "that's",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 204940,
+      "endMs": 205100,
+      "text": "okay",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 205100,
+      "endMs": 205620,
+      "text": "baby",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 206340,
+      "endMs": 206540,
+      "text": "Only",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 206540,
+      "endMs": 207080,
+      "text": "words",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 207080,
+      "endMs": 207800,
+      "text": "bleed",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 207800,
+      "endMs": 208940,
+      "text": "inside",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 208940,
+      "endMs": 209320,
+      "text": "these",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 209320,
+      "endMs": 209640,
+      "text": "pages",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 209640,
+      "endMs": 210380,
+      "text": "you",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 210380,
+      "endMs": 210660,
+      "text": "just",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 210660,
+      "endMs": 210920,
+      "text": "hold",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 210920,
+      "endMs": 211780,
+      "text": "me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 212440,
+      "endMs": 212820,
+      "text": "I",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 212820,
+      "endMs": 213400,
+      "text": "won't",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 213400,
+      "endMs": 213760,
+      "text": "ever",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 213760,
+      "endMs": 214380,
+      "text": "let",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 214380,
+      "endMs": 214500,
+      "text": "you",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 214500,
+      "endMs": 215040,
+      "text": "go",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 215420,
+      "endMs": 217780,
+      "text": "When",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 217780,
+      "endMs": 218280,
+      "text": "I'm",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 218280,
+      "endMs": 218540,
+      "text": "away",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 219980,
+      "endMs": 220820,
+      "text": "I",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 220820,
+      "endMs": 221020,
+      "text": "will",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 221020,
+      "endMs": 221600,
+      "text": "remember",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 221600,
+      "endMs": 222520,
+      "text": "how",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 222520,
+      "endMs": 222560,
+      "text": "you",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 222520,
+      "endMs": 222840,
+      "text": "kissed",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 223300,
+      "endMs": 223760,
+      "text": "me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 223760,
+      "endMs": 224820,
+      "text": "under",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 224820,
+      "endMs": 225240,
+      "text": "the",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 225240,
+      "endMs": 226080,
+      "text": "lamppost",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 230000,
+      "endMs": 230040,
+      "text": "Back",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 230020,
+      "endMs": 230060,
+      "text": "on",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 230020,
+      "endMs": 230280,
+      "text": "Sixth",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 230400,
+      "endMs": 230550,
+      "text": "Street",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 232700,
+      "endMs": 232850,
+      "text": "through",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 232850,
+      "endMs": 233000,
+      "text": "the",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233000,
+      "endMs": 233080,
+      "text": "phone",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233270,
+      "endMs": 233310,
+      "text": "Wait",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233270,
+      "endMs": 233420,
+      "text": "Wait",
       "sectionId": "outro"
     },
     {
-      "startMs": 238949,
-      "endMs": 240698,
-      "text": "come home",
+      "startMs": 233420,
+      "endMs": 233460,
+      "text": "for",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233420,
+      "endMs": 233570,
+      "text": "for",
+      "sectionId": "outro"
+    },
+    {
+      "startMs": 233570,
+      "endMs": 233610,
+      "text": "me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233570,
+      "endMs": 233720,
+      "text": "me",
+      "sectionId": "outro"
+    },
+    {
+      "startMs": 233720,
+      "endMs": 233760,
+      "text": "to",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233720,
+      "endMs": 233920,
+      "text": "to",
+      "sectionId": "outro"
+    },
+    {
+      "startMs": 233920,
+      "endMs": 233960,
+      "text": "come",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 233920,
+      "endMs": 234340,
+      "text": "come",
+      "sectionId": "outro"
+    },
+    {
+      "startMs": 234340,
+      "endMs": 234380,
+      "text": "home",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 234340,
+      "endMs": 234880,
+      "text": "home",
       "sectionId": "outro"
     }
   ],
@@ -661,9 +1976,8 @@
     {
       "type": "chord",
       "startMs": 0,
-      "durationMs": 2307,
+      "durationMs": 2162,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -676,23 +1990,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 540,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1351,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1892,
           "direction": "up"
         }
       ],
@@ -700,10 +2014,9 @@
     },
     {
       "type": "chord",
-      "startMs": 2307,
-      "durationMs": 2307,
+      "startMs": 2162,
+      "durationMs": 2163,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -716,23 +2029,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 541,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1352,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1893,
           "direction": "up"
         }
       ],
@@ -740,10 +2053,9 @@
     },
     {
       "type": "chord",
-      "startMs": 4613,
-      "durationMs": 2307,
+      "startMs": 4325,
+      "durationMs": 2162,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -756,23 +2068,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 540,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1351,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1892,
           "direction": "up"
         }
       ],
@@ -780,10 +2092,9 @@
     },
     {
       "type": "chord",
-      "startMs": 6920,
-      "durationMs": 2307,
+      "startMs": 6487,
+      "durationMs": 2163,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -796,23 +2107,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 541,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1352,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1893,
           "direction": "up"
         }
       ],
@@ -820,10 +2131,9 @@
     },
     {
       "type": "chord",
-      "startMs": 9227,
-      "durationMs": 2307,
+      "startMs": 8650,
+      "durationMs": 2162,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -836,23 +2146,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 540,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1351,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1892,
           "direction": "up"
         }
       ],
@@ -860,10 +2170,9 @@
     },
     {
       "type": "chord",
-      "startMs": 11533,
-      "durationMs": 2307,
+      "startMs": 10812,
+      "durationMs": 2163,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -876,23 +2185,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 541,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1352,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1893,
           "direction": "up"
         }
       ],
@@ -900,10 +2209,9 @@
     },
     {
       "type": "chord",
-      "startMs": 13840,
-      "durationMs": 2307,
+      "startMs": 12975,
+      "durationMs": 2162,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -916,23 +2224,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 540,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
           "direction": "up"
         },
         {
-          "offsetMs": 1442,
+          "offsetMs": 1351,
           "direction": "up"
         },
         {
-          "offsetMs": 1730,
+          "offsetMs": 1622,
           "direction": "down"
         },
         {
-          "offsetMs": 2018,
+          "offsetMs": 1892,
           "direction": "up"
         }
       ],
@@ -940,10 +2248,9 @@
     },
     {
       "type": "chord",
-      "startMs": 16147,
-      "durationMs": 1153,
+      "startMs": 15137,
+      "durationMs": 2163,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -956,11 +2263,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 577,
+          "offsetMs": 541,
           "direction": "down"
         },
         {
-          "offsetMs": 865,
+          "offsetMs": 811,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1352,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1622,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1893,
           "direction": "up"
         }
       ],
@@ -969,9 +2288,8 @@
     {
       "type": "chord",
       "startMs": 17300,
-      "durationMs": 2169,
+      "durationMs": 2560,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -984,23 +2302,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 640,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 960,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 1600,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1920,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 2240,
           "direction": "up"
         }
       ],
@@ -1009,10 +2327,9 @@
     },
     {
       "type": "chord",
-      "startMs": 19469,
-      "durationMs": 2169,
+      "startMs": 19860,
+      "durationMs": 3380,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1025,23 +2342,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 845,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 1268,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 2112,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 2535,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 2958,
           "direction": "up"
         }
       ],
@@ -1050,10 +2367,9 @@
     },
     {
       "type": "chord",
-      "startMs": 21638,
-      "durationMs": 2169,
+      "startMs": 23240,
+      "durationMs": 1820,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -1066,23 +2382,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 455,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 682,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 1138,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1365,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 1592,
           "direction": "up"
         }
       ],
@@ -1091,10 +2407,9 @@
     },
     {
       "type": "chord",
-      "startMs": 23806,
-      "durationMs": 2169,
+      "startMs": 25060,
+      "durationMs": 1920,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -1107,23 +2422,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 480,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 720,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 1200,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1440,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 1680,
           "direction": "up"
         }
       ],
@@ -1132,10 +2447,9 @@
     },
     {
       "type": "chord",
-      "startMs": 25975,
-      "durationMs": 2169,
+      "startMs": 26980,
+      "durationMs": 1340,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -1148,23 +2462,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 335,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
+          "offsetMs": 502,
           "direction": "up"
         }
       ],
@@ -1173,10 +2475,9 @@
     },
     {
       "type": "chord",
-      "startMs": 28144,
-      "durationMs": 2169,
+      "startMs": 28320,
+      "durationMs": 2560,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -1189,23 +2490,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 640,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 960,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 1600,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1920,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 2240,
           "direction": "up"
         }
       ],
@@ -1214,10 +2515,9 @@
     },
     {
       "type": "chord",
-      "startMs": 30312,
-      "durationMs": 2169,
+      "startMs": 33960,
+      "durationMs": 1080,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -1230,35 +2530,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 270,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
+          "offsetMs": 405,
           "direction": "up"
         }
       ],
       "sectionId": "verse1",
-      "lyric": "When it gets"
+      "lyric": "When it"
     },
     {
       "type": "chord",
-      "startMs": 32481,
-      "durationMs": 2169,
+      "startMs": 35040,
+      "durationMs": 400,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -1269,37 +2556,16 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 542,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
-          "direction": "up"
         }
       ],
       "sectionId": "verse1",
-      "lyric": "hard"
+      "lyric": "gets"
     },
     {
       "type": "chord",
-      "startMs": 34650,
-      "durationMs": 2169,
+      "startMs": 35440,
+      "durationMs": 998,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1312,35 +2578,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 250,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
+          "offsetMs": 374,
           "direction": "up"
         }
       ],
       "sectionId": "verse1",
-      "lyric": "You know it can get"
+      "lyric": "Hard"
     },
     {
       "type": "chord",
-      "startMs": 36819,
-      "durationMs": 2169,
+      "startMs": 38160,
+      "durationMs": 1580,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1353,35 +2606,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 395,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 592,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 988,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1185,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 1382,
           "direction": "up"
         }
       ],
       "sectionId": "verse1",
-      "lyric": "hard sometimes"
+      "lyric": "You know it can get hard"
     },
     {
       "type": "chord",
-      "startMs": 38988,
-      "durationMs": 2169,
+      "startMs": 39740,
+      "durationMs": 2100,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -1394,23 +2646,63 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 525,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 788,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 1312,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 1575,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 1838,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "sometimes"
+    },
+    {
+      "type": "chord",
+      "startMs": 41840,
+      "durationMs": 1680,
+      "label": "Am",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 420,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 630,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1050,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1260,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1470,
           "direction": "up"
         }
       ],
@@ -1419,51 +2711,9 @@
     },
     {
       "type": "chord",
-      "startMs": 41156,
-      "durationMs": 2169,
-      "label": "Am",
-      "color": "#C45C8A",
-      "frets": [
-        2,
-        0,
-        0,
-        0
-      ],
-      "strums": [
-        {
-          "offsetMs": 0,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 542,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
-          "direction": "up"
-        }
-      ],
-      "sectionId": "verse1",
-      "lyric": "only thing"
-    },
-    {
-      "type": "chord",
-      "startMs": 43325,
-      "durationMs": 2169,
+      "startMs": 43520,
+      "durationMs": 1400,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -1476,23 +2726,51 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 350,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 525,
           "direction": "up"
-        },
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "only thing"
+    },
+    {
+      "type": "chord",
+      "startMs": 44920,
+      "durationMs": 1540,
+      "label": "G",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
         {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
+          "offsetMs": 0,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 385,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 578,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 962,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1155,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1348,
           "direction": "up"
         }
       ],
@@ -1501,15 +2779,34 @@
     },
     {
       "type": "chord",
-      "startMs": 45494,
-      "durationMs": 2169,
-      "label": "G",
-      "color": "#4A7BC8",
+      "startMs": 46460,
+      "durationMs": 420,
+      "label": "F",
       "frets": [
-        0,
         2,
-        3,
-        2
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "feel"
+    },
+    {
+      "type": "chord",
+      "startMs": 46880,
+      "durationMs": 5100,
+      "label": "F",
+      "frets": [
+        2,
+        0,
+        1,
+        0
       ],
       "strums": [
         {
@@ -1517,115 +2814,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 542,
+          "offsetMs": 1275,
           "direction": "down"
         },
         {
-          "offsetMs": 813,
+          "offsetMs": 1912,
           "direction": "up"
         },
         {
-          "offsetMs": 1355,
+          "offsetMs": 3188,
           "direction": "up"
         },
         {
-          "offsetMs": 1627,
+          "offsetMs": 3825,
           "direction": "down"
         },
         {
-          "offsetMs": 1898,
+          "offsetMs": 4462,
           "direction": "up"
         }
       ],
       "sectionId": "verse1",
-      "lyric": "feel alive"
+      "lyric": "alive"
     },
     {
       "type": "chord",
-      "startMs": 47662,
-      "durationMs": 2169,
-      "label": "F",
-      "color": "#E07A3D",
-      "frets": [
-        2,
-        0,
-        1,
-        0
-      ],
-      "strums": [
-        {
-          "offsetMs": 0,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 542,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
-          "direction": "up"
-        }
-      ],
-      "sectionId": "verse1"
-    },
-    {
-      "type": "chord",
-      "startMs": 49831,
-      "durationMs": 2169,
-      "label": "F",
-      "color": "#E07A3D",
-      "frets": [
-        2,
-        0,
-        1,
-        0
-      ],
-      "strums": [
-        {
-          "offsetMs": 0,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 542,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 813,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1355,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1627,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1898,
-          "direction": "up"
-        }
-      ],
-      "sectionId": "verse1"
-    },
-    {
-      "type": "chord",
-      "startMs": 52000,
-      "durationMs": 2000,
+      "startMs": 51980,
+      "durationMs": 1780,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -1638,23 +2854,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 445,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 668,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1112,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1335,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1558,
           "direction": "up"
         }
       ],
@@ -1663,10 +2879,9 @@
     },
     {
       "type": "chord",
-      "startMs": 54000,
-      "durationMs": 2000,
+      "startMs": 53760,
+      "durationMs": 1322,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -1679,23 +2894,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 330,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 496,
           "direction": "up"
         }
       ],
@@ -1704,10 +2907,9 @@
     },
     {
       "type": "chord",
-      "startMs": 56000,
-      "durationMs": 2000,
+      "startMs": 56440,
+      "durationMs": 1740,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1720,35 +2922,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 435,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 652,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1088,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1305,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1522,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "We made these memories"
+      "lyric": "We made these memories for"
     },
     {
       "type": "chord",
-      "startMs": 58000,
-      "durationMs": 2000,
+      "startMs": 58180,
+      "durationMs": 866,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -1761,35 +2962,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 216,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 325,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "for ourselves"
+      "lyric": "ourselves"
     },
     {
       "type": "chord",
-      "startMs": 60000,
-      "durationMs": 2000,
+      "startMs": 60040,
+      "durationMs": 2180,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -1802,35 +2990,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 545,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 818,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1362,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1635,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1908,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "Where our eyes are never"
+      "lyric": "Where our eyes are never closing"
     },
     {
       "type": "chord",
-      "startMs": 62000,
-      "durationMs": 2000,
+      "startMs": 62220,
+      "durationMs": 1730,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -1843,35 +3030,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 432,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 649,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1081,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1298,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1514,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "closing"
+      "lyric": "Hearts are never broken"
     },
     {
       "type": "chord",
-      "startMs": 64000,
-      "durationMs": 2000,
+      "startMs": 63950,
+      "durationMs": 1750,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1884,35 +3070,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 438,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 656,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1094,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1312,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1531,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "Hearts are never broken and"
+      "lyric": "And times are forever frozen"
     },
     {
       "type": "chord",
-      "startMs": 66000,
-      "durationMs": 2000,
+      "startMs": 65700,
+      "durationMs": 1420,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -1925,35 +3110,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 355,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 532,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 888,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1065,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1242,
           "direction": "up"
         }
       ],
       "sectionId": "pre1",
-      "lyric": "time's forever frozen still"
+      "lyric": "still"
     },
     {
       "type": "chord",
-      "startMs": 68000,
-      "durationMs": 2000,
+      "startMs": 67120,
+      "durationMs": 2500,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -1966,23 +3150,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 625,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 938,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1562,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1875,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2188,
           "direction": "up"
         }
       ],
@@ -1991,10 +3175,9 @@
     },
     {
       "type": "chord",
-      "startMs": 70000,
-      "durationMs": 2000,
+      "startMs": 69620,
+      "durationMs": 2880,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -2007,23 +3190,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 720,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 1080,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1800,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 2160,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2520,
           "direction": "up"
         }
       ],
@@ -2032,10 +3215,9 @@
     },
     {
       "type": "chord",
-      "startMs": 72000,
-      "durationMs": 2000,
+      "startMs": 72500,
+      "durationMs": 1900,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2048,23 +3230,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 475,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 712,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1188,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1425,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1662,
           "direction": "up"
         }
       ],
@@ -2073,10 +3255,9 @@
     },
     {
       "type": "chord",
-      "startMs": 74000,
-      "durationMs": 2000,
+      "startMs": 74400,
+      "durationMs": 2240,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2089,23 +3270,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 560,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 840,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1400,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1680,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1960,
           "direction": "up"
         }
       ],
@@ -2114,10 +3295,9 @@
     },
     {
       "type": "chord",
-      "startMs": 76000,
-      "durationMs": 2000,
+      "startMs": 76640,
+      "durationMs": 1180,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2130,23 +3310,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 295,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 442,
           "direction": "up"
         }
       ],
@@ -2155,10 +3323,9 @@
     },
     {
       "type": "chord",
-      "startMs": 78000,
-      "durationMs": 2000,
+      "startMs": 77820,
+      "durationMs": 2640,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2171,23 +3338,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 660,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 990,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1650,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1980,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2310,
           "direction": "up"
         }
       ],
@@ -2196,10 +3363,9 @@
     },
     {
       "type": "chord",
-      "startMs": 80000,
-      "durationMs": 2000,
+      "startMs": 80460,
+      "durationMs": 989,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2212,23 +3378,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 247,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 371,
           "direction": "up"
         }
       ],
@@ -2237,10 +3391,9 @@
     },
     {
       "type": "chord",
-      "startMs": 82000,
-      "durationMs": 2000,
+      "startMs": 82730,
+      "durationMs": 1210,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2253,63 +3406,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 302,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
-          "direction": "up"
-        }
-      ],
-      "sectionId": "chorus1"
-    },
-    {
-      "type": "chord",
-      "startMs": 84000,
-      "durationMs": 2000,
-      "label": "C",
-      "color": "#3D9B6E",
-      "frets": [
-        0,
-        0,
-        0,
-        3
-      ],
-      "strums": [
-        {
-          "offsetMs": 0,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 454,
           "direction": "up"
         }
       ],
@@ -2318,10 +3419,29 @@
     },
     {
       "type": "chord",
-      "startMs": 86000,
-      "durationMs": 2000,
+      "startMs": 83940,
+      "durationMs": 400,
       "label": "C",
-      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "come"
+    },
+    {
+      "type": "chord",
+      "startMs": 84340,
+      "durationMs": 1486,
+      "label": "C",
       "frets": [
         0,
         0,
@@ -2334,35 +3454,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 372,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 557,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 929,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1114,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1300,
           "direction": "up"
         }
       ],
       "sectionId": "chorus1",
-      "lyric": "come home"
+      "lyric": "home"
     },
     {
       "type": "chord",
-      "startMs": 88000,
-      "durationMs": 2081,
+      "startMs": 87660,
+      "durationMs": 1726,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -2375,23 +3494,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 432,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 647,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1079,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1294,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 1510,
           "direction": "up"
         }
       ],
@@ -2400,10 +3519,9 @@
     },
     {
       "type": "chord",
-      "startMs": 90081,
-      "durationMs": 2081,
+      "startMs": 90240,
+      "durationMs": 2820,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -2416,23 +3534,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 705,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 1058,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1762,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 2115,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 2468,
           "direction": "up"
         }
       ],
@@ -2441,10 +3559,9 @@
     },
     {
       "type": "chord",
-      "startMs": 92162,
-      "durationMs": 2081,
+      "startMs": 93060,
+      "durationMs": 1746,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2457,23 +3574,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 436,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 655,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1091,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1310,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 1528,
           "direction": "up"
         }
       ],
@@ -2482,10 +3599,9 @@
     },
     {
       "type": "chord",
-      "startMs": 94244,
-      "durationMs": 2081,
+      "startMs": 96080,
+      "durationMs": 640,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2498,23 +3614,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 160,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
+          "offsetMs": 240,
           "direction": "up"
         }
       ],
@@ -2523,10 +3627,9 @@
     },
     {
       "type": "chord",
-      "startMs": 96325,
-      "durationMs": 2081,
+      "startMs": 96720,
+      "durationMs": 1320,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2539,23 +3642,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 330,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
+          "offsetMs": 495,
           "direction": "up"
         }
       ],
@@ -2564,10 +3655,9 @@
     },
     {
       "type": "chord",
-      "startMs": 98406,
-      "durationMs": 2081,
+      "startMs": 98040,
+      "durationMs": 2720,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2580,23 +3670,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 680,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 1020,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1700,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 2040,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 2380,
           "direction": "up"
         }
       ],
@@ -2605,10 +3695,9 @@
     },
     {
       "type": "chord",
-      "startMs": 100488,
-      "durationMs": 2081,
+      "startMs": 103220,
+      "durationMs": 1760,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2621,23 +3710,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 440,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 660,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1100,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1320,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 1540,
           "direction": "up"
         }
       ],
@@ -2646,10 +3735,9 @@
     },
     {
       "type": "chord",
-      "startMs": 102569,
-      "durationMs": 2081,
+      "startMs": 104980,
+      "durationMs": 820,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2662,23 +3750,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 205,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
+          "offsetMs": 308,
           "direction": "up"
         }
       ],
@@ -2687,10 +3763,9 @@
     },
     {
       "type": "chord",
-      "startMs": 104650,
-      "durationMs": 2081,
+      "startMs": 105800,
+      "durationMs": 2720,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -2703,23 +3778,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 680,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 1020,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1700,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 2040,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 2380,
           "direction": "up"
         }
       ],
@@ -2728,10 +3803,9 @@
     },
     {
       "type": "chord",
-      "startMs": 106731,
-      "durationMs": 2081,
+      "startMs": 108520,
+      "durationMs": 2920,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -2744,23 +3818,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 730,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 1095,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1825,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 2190,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 2555,
           "direction": "up"
         }
       ],
@@ -2769,10 +3843,9 @@
     },
     {
       "type": "chord",
-      "startMs": 108812,
-      "durationMs": 2081,
+      "startMs": 111440,
+      "durationMs": 1660,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2785,23 +3858,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 415,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 622,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1038,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1245,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 1452,
           "direction": "up"
         }
       ],
@@ -2810,10 +3883,9 @@
     },
     {
       "type": "chord",
-      "startMs": 110894,
-      "durationMs": 2081,
+      "startMs": 113100,
+      "durationMs": 2190,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -2826,23 +3898,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 548,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 821,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1369,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1642,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 1916,
           "direction": "up"
         }
       ],
@@ -2851,10 +3923,9 @@
     },
     {
       "type": "chord",
-      "startMs": 112975,
-      "durationMs": 2081,
+      "startMs": 115290,
+      "durationMs": 2590,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2867,23 +3938,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 520,
+          "offsetMs": 648,
           "direction": "down"
         },
         {
-          "offsetMs": 780,
+          "offsetMs": 971,
           "direction": "up"
         },
         {
-          "offsetMs": 1301,
+          "offsetMs": 1619,
           "direction": "up"
         },
         {
-          "offsetMs": 1561,
+          "offsetMs": 1942,
           "direction": "down"
         },
         {
-          "offsetMs": 1821,
+          "offsetMs": 2266,
           "direction": "up"
         }
       ],
@@ -2892,10 +3963,9 @@
     },
     {
       "type": "chord",
-      "startMs": 115056,
-      "durationMs": 2081,
+      "startMs": 121150,
+      "durationMs": 400,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -2906,37 +3976,16 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 520,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
-          "direction": "up"
         }
       ],
       "sectionId": "verse2",
-      "lyric": "when we die"
+      "lyric": "when we"
     },
     {
       "type": "chord",
-      "startMs": 117138,
-      "durationMs": 2081,
+      "startMs": 121550,
+      "durationMs": 400,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2947,36 +3996,16 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 520,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
-          "direction": "up"
         }
       ],
-      "sectionId": "verse2"
+      "sectionId": "verse2",
+      "lyric": "die"
     },
     {
       "type": "chord",
-      "startMs": 119219,
-      "durationMs": 2081,
+      "startMs": 121950,
+      "durationMs": 400,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -2987,36 +4016,15 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 520,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 780,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1301,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1561,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1821,
-          "direction": "up"
         }
       ],
       "sectionId": "verse2"
     },
     {
       "type": "chord",
-      "startMs": 121300,
-      "durationMs": 2088,
+      "startMs": 122350,
+      "durationMs": 990,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3029,23 +4037,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 248,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1305,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1566,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1827,
+          "offsetMs": 371,
           "direction": "up"
         }
       ],
@@ -3054,10 +4050,9 @@
     },
     {
       "type": "chord",
-      "startMs": 123388,
-      "durationMs": 2088,
+      "startMs": 123340,
+      "durationMs": 718,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3070,23 +4065,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 180,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1305,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1566,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1827,
+          "offsetMs": 269,
           "direction": "up"
         }
       ],
@@ -3095,10 +4078,9 @@
     },
     {
       "type": "chord",
-      "startMs": 125475,
-      "durationMs": 2088,
+      "startMs": 124940,
+      "durationMs": 2620,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3111,35 +4093,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 655,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
+          "offsetMs": 982,
           "direction": "up"
         },
         {
-          "offsetMs": 1305,
+          "offsetMs": 1638,
           "direction": "up"
         },
         {
-          "offsetMs": 1566,
+          "offsetMs": 1965,
           "direction": "down"
         },
         {
-          "offsetMs": 1827,
+          "offsetMs": 2292,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "We made these memories"
+      "lyric": "We made these memories for"
     },
     {
       "type": "chord",
-      "startMs": 127562,
-      "durationMs": 2088,
+      "startMs": 127560,
+      "durationMs": 1020,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3152,35 +4133,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 255,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1305,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1566,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1827,
+          "offsetMs": 382,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "for ourselves"
+      "lyric": "ourselves"
     },
     {
       "type": "chord",
-      "startMs": 129650,
-      "durationMs": 2088,
+      "startMs": 129200,
+      "durationMs": 2120,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3193,35 +4161,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 530,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
+          "offsetMs": 795,
           "direction": "up"
         },
         {
-          "offsetMs": 1305,
+          "offsetMs": 1325,
           "direction": "up"
         },
         {
-          "offsetMs": 1566,
+          "offsetMs": 1590,
           "direction": "down"
         },
         {
-          "offsetMs": 1827,
+          "offsetMs": 1855,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "Where our eyes are never"
+      "lyric": "Where our eyes are never closing"
     },
     {
       "type": "chord",
-      "startMs": 131738,
-      "durationMs": 2088,
+      "startMs": 131320,
+      "durationMs": 2030,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3234,35 +4201,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 508,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
+          "offsetMs": 761,
           "direction": "up"
         },
         {
-          "offsetMs": 1305,
+          "offsetMs": 1269,
           "direction": "up"
         },
         {
-          "offsetMs": 1566,
+          "offsetMs": 1522,
           "direction": "down"
         },
         {
-          "offsetMs": 1827,
+          "offsetMs": 1776,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "closing"
+      "lyric": "Hearts are never broken"
     },
     {
       "type": "chord",
-      "startMs": 133825,
-      "durationMs": 2088,
+      "startMs": 133350,
+      "durationMs": 1750,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3275,35 +4241,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 438,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
+          "offsetMs": 656,
           "direction": "up"
         },
         {
-          "offsetMs": 1305,
+          "offsetMs": 1094,
           "direction": "up"
         },
         {
-          "offsetMs": 1566,
+          "offsetMs": 1312,
           "direction": "down"
         },
         {
-          "offsetMs": 1827,
+          "offsetMs": 1531,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "Hearts are never broken and"
+      "lyric": "And times are forever frozen"
     },
     {
       "type": "chord",
-      "startMs": 135912,
-      "durationMs": 2088,
+      "startMs": 135100,
+      "durationMs": 1020,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3316,35 +4281,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 522,
+          "offsetMs": 255,
           "direction": "down"
         },
         {
-          "offsetMs": 783,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1305,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1566,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1827,
+          "offsetMs": 382,
           "direction": "up"
         }
       ],
       "sectionId": "pre2",
-      "lyric": "time's forever frozen still"
+      "lyric": "still"
     },
     {
       "type": "chord",
-      "startMs": 138000,
-      "durationMs": 2000,
+      "startMs": 136720,
+      "durationMs": 2440,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3357,23 +4309,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 610,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 915,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1525,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1830,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2135,
           "direction": "up"
         }
       ],
@@ -3382,10 +4334,9 @@
     },
     {
       "type": "chord",
-      "startMs": 140000,
-      "durationMs": 2000,
+      "startMs": 139160,
+      "durationMs": 2840,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3398,23 +4349,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 710,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 1065,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1775,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 2130,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2485,
           "direction": "up"
         }
       ],
@@ -3424,9 +4375,8 @@
     {
       "type": "chord",
       "startMs": 142000,
-      "durationMs": 2000,
+      "durationMs": 1840,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3439,23 +4389,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 460,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 690,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1150,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1380,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1610,
           "direction": "up"
         }
       ],
@@ -3464,10 +4414,9 @@
     },
     {
       "type": "chord",
-      "startMs": 144000,
-      "durationMs": 2000,
+      "startMs": 143840,
+      "durationMs": 2280,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3480,23 +4429,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 570,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 855,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1425,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1710,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1995,
           "direction": "up"
         }
       ],
@@ -3505,10 +4454,9 @@
     },
     {
       "type": "chord",
-      "startMs": 146000,
-      "durationMs": 2000,
+      "startMs": 146120,
+      "durationMs": 1360,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3521,23 +4469,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 340,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 510,
           "direction": "up"
         }
       ],
@@ -3546,10 +4482,9 @@
     },
     {
       "type": "chord",
-      "startMs": 148000,
-      "durationMs": 2000,
+      "startMs": 147480,
+      "durationMs": 2460,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3562,23 +4497,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 615,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 922,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1538,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1845,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 2152,
           "direction": "up"
         }
       ],
@@ -3587,10 +4522,9 @@
     },
     {
       "type": "chord",
-      "startMs": 150000,
-      "durationMs": 2000,
+      "startMs": 149940,
+      "durationMs": 1006,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3603,23 +4537,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 252,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1250,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1500,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1750,
+          "offsetMs": 377,
           "direction": "up"
         }
       ],
@@ -3628,10 +4550,9 @@
     },
     {
       "type": "chord",
-      "startMs": 152000,
-      "durationMs": 2000,
+      "startMs": 151755,
+      "durationMs": 1815,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3644,35 +4565,33 @@
           "direction": "down"
         },
         {
-          "offsetMs": 500,
+          "offsetMs": 454,
           "direction": "down"
         },
         {
-          "offsetMs": 750,
+          "offsetMs": 681,
           "direction": "up"
         },
         {
-          "offsetMs": 1250,
+          "offsetMs": 1134,
           "direction": "up"
         },
         {
-          "offsetMs": 1500,
+          "offsetMs": 1361,
           "direction": "down"
         },
         {
-          "offsetMs": 1750,
+          "offsetMs": 1588,
           "direction": "up"
         }
       ],
-      "sectionId": "chorus2",
-      "lyric": "Wait for me to come home"
+      "sectionId": "chorus2"
     },
     {
       "type": "chord",
-      "startMs": 154000,
-      "durationMs": 2286,
+      "startMs": 153570,
+      "durationMs": 2400,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3685,23 +4604,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 600,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 900,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1500,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1800,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 2100,
           "direction": "up"
         }
       ],
@@ -3710,10 +4629,9 @@
     },
     {
       "type": "chord",
-      "startMs": 156286,
-      "durationMs": 2286,
+      "startMs": 155970,
+      "durationMs": 1860,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -3726,23 +4644,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 465,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 698,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1162,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1395,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1628,
           "direction": "up"
         }
       ],
@@ -3751,10 +4669,9 @@
     },
     {
       "type": "chord",
-      "startMs": 158571,
-      "durationMs": 2286,
+      "startMs": 157830,
+      "durationMs": 1670,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3767,23 +4684,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 418,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 626,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1044,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1252,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1461,
           "direction": "up"
         }
       ],
@@ -3792,10 +4709,9 @@
     },
     {
       "type": "chord",
-      "startMs": 160857,
-      "durationMs": 2286,
+      "startMs": 159500,
+      "durationMs": 1500,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -3808,35 +4724,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 375,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 562,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 938,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1125,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1312,
           "direction": "up"
         }
       ],
       "sectionId": "bridge",
-      "lyric": "inside these pages"
+      "lyric": "inside these"
     },
     {
       "type": "chord",
-      "startMs": 163143,
-      "durationMs": 2286,
+      "startMs": 161000,
+      "durationMs": 3120,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3849,35 +4764,34 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 780,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 1170,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1950,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 2340,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 2730,
           "direction": "up"
         }
       ],
       "sectionId": "bridge",
-      "lyric": "you just hold me"
+      "lyric": "pages you just hold me"
     },
     {
       "type": "chord",
-      "startMs": 165429,
-      "durationMs": 2286,
+      "startMs": 164120,
+      "durationMs": 1000,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -3890,35 +4804,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 250,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1429,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1714,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 2000,
+          "offsetMs": 375,
           "direction": "up"
         }
       ],
       "sectionId": "bridge",
-      "lyric": "And I won't ever"
+      "lyric": "And I won't"
     },
     {
       "type": "chord",
-      "startMs": 167714,
-      "durationMs": 2286,
+      "startMs": 165120,
+      "durationMs": 1160,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3931,35 +4832,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 290,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1429,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1714,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 2000,
+          "offsetMs": 435,
           "direction": "up"
         }
       ],
       "sectionId": "bridge",
-      "lyric": "let you go"
+      "lyric": "ever let you"
     },
     {
       "type": "chord",
-      "startMs": 170000,
-      "durationMs": 2286,
+      "startMs": 166280,
+      "durationMs": 1320,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -3972,34 +4860,22 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 330,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1429,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1714,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 2000,
+          "offsetMs": 495,
           "direction": "up"
         }
       ],
-      "sectionId": "bridge"
+      "sectionId": "bridge",
+      "lyric": "go"
     },
     {
       "type": "chord",
-      "startMs": 172286,
-      "durationMs": 2286,
+      "startMs": 171660,
+      "durationMs": 1940,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -4012,23 +4888,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 485,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 728,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1212,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1455,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1698,
           "direction": "up"
         }
       ],
@@ -4037,10 +4913,9 @@
     },
     {
       "type": "chord",
-      "startMs": 174571,
-      "durationMs": 2286,
+      "startMs": 173600,
+      "durationMs": 1420,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -4053,23 +4928,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 355,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 532,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 888,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1065,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1242,
           "direction": "up"
         }
       ],
@@ -4078,10 +4953,9 @@
     },
     {
       "type": "chord",
-      "startMs": 176857,
-      "durationMs": 2286,
+      "startMs": 175020,
+      "durationMs": 2600,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4094,23 +4968,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 650,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 975,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1625,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1950,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 2275,
           "direction": "up"
         }
       ],
@@ -4119,10 +4993,9 @@
     },
     {
       "type": "chord",
-      "startMs": 179143,
-      "durationMs": 2286,
+      "startMs": 177620,
+      "durationMs": 1440,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4135,23 +5008,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 360,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 540,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 900,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1080,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 1260,
           "direction": "up"
         }
       ],
@@ -4160,10 +5033,9 @@
     },
     {
       "type": "chord",
-      "startMs": 181429,
-      "durationMs": 2286,
+      "startMs": 179060,
+      "durationMs": 2540,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4176,23 +5048,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 635,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 952,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 1588,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 1905,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 2222,
           "direction": "up"
         }
       ],
@@ -4201,10 +5073,9 @@
     },
     {
       "type": "chord",
-      "startMs": 183714,
-      "durationMs": 2286,
+      "startMs": 181600,
+      "durationMs": 4400,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4217,23 +5088,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 571,
+          "offsetMs": 1100,
           "direction": "down"
         },
         {
-          "offsetMs": 857,
+          "offsetMs": 1650,
           "direction": "up"
         },
         {
-          "offsetMs": 1429,
+          "offsetMs": 2750,
           "direction": "up"
         },
         {
-          "offsetMs": 1714,
+          "offsetMs": 3300,
           "direction": "down"
         },
         {
-          "offsetMs": 2000,
+          "offsetMs": 3850,
           "direction": "up"
         }
       ],
@@ -4243,9 +5114,8 @@
     {
       "type": "chord",
       "startMs": 186000,
-      "durationMs": 2226,
+      "durationMs": 1794,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4258,23 +5128,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 673,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1346,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1570,
           "direction": "up"
         }
       ],
@@ -4283,10 +5153,9 @@
     },
     {
       "type": "chord",
-      "startMs": 188226,
-      "durationMs": 2226,
+      "startMs": 187794,
+      "durationMs": 1794,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4299,23 +5168,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 673,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1346,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1570,
           "direction": "up"
         }
       ],
@@ -4324,10 +5193,9 @@
     },
     {
       "type": "chord",
-      "startMs": 190452,
-      "durationMs": 2226,
+      "startMs": 189588,
+      "durationMs": 1793,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4340,23 +5208,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 672,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1345,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1569,
           "direction": "up"
         }
       ],
@@ -4365,10 +5233,9 @@
     },
     {
       "type": "chord",
-      "startMs": 192678,
-      "durationMs": 2226,
+      "startMs": 191381,
+      "durationMs": 1794,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4381,23 +5248,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 673,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1346,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1570,
           "direction": "up"
         }
       ],
@@ -4406,10 +5273,9 @@
     },
     {
       "type": "chord",
-      "startMs": 194904,
-      "durationMs": 2226,
+      "startMs": 193175,
+      "durationMs": 1794,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -4422,23 +5288,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 673,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1346,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1570,
           "direction": "up"
         }
       ],
@@ -4447,10 +5313,9 @@
     },
     {
       "type": "chord",
-      "startMs": 197130,
-      "durationMs": 2226,
+      "startMs": 194969,
+      "durationMs": 1793,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -4463,23 +5328,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 672,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1345,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1569,
           "direction": "up"
         }
       ],
@@ -4488,10 +5353,9 @@
     },
     {
       "type": "chord",
-      "startMs": 199357,
-      "durationMs": 2226,
+      "startMs": 196762,
+      "durationMs": 1794,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -4504,23 +5368,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 448,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 673,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1121,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1346,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1570,
           "direction": "up"
         }
       ],
@@ -4529,10 +5393,9 @@
     },
     {
       "type": "chord",
-      "startMs": 201583,
-      "durationMs": 2226,
+      "startMs": 198556,
+      "durationMs": 1824,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -4545,23 +5408,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 456,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 684,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1140,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1368,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1596,
           "direction": "up"
         }
       ],
@@ -4569,10 +5432,9 @@
     },
     {
       "type": "chord",
-      "startMs": 203809,
-      "durationMs": 2226,
+      "startMs": 200380,
+      "durationMs": 3950,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4585,23 +5447,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 988,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 1481,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 2469,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 2962,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 3456,
           "direction": "up"
         }
       ],
@@ -4610,10 +5472,9 @@
     },
     {
       "type": "chord",
-      "startMs": 206035,
-      "durationMs": 2226,
+      "startMs": 204330,
+      "durationMs": 2010,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4626,23 +5487,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 502,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 754,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1256,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1508,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1759,
           "direction": "up"
         }
       ],
@@ -4651,10 +5512,9 @@
     },
     {
       "type": "chord",
-      "startMs": 208261,
-      "durationMs": 2226,
+      "startMs": 206340,
+      "durationMs": 1460,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4667,23 +5527,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 365,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 548,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 912,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1095,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1278,
           "direction": "up"
         }
       ],
@@ -4692,10 +5552,9 @@
     },
     {
       "type": "chord",
-      "startMs": 210487,
-      "durationMs": 2226,
+      "startMs": 207800,
+      "durationMs": 1840,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4708,23 +5567,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 460,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 690,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1150,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1380,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1610,
           "direction": "up"
         }
       ],
@@ -4733,10 +5592,9 @@
     },
     {
       "type": "chord",
-      "startMs": 212713,
-      "durationMs": 2226,
+      "startMs": 209640,
+      "durationMs": 2800,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -4749,23 +5607,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 700,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 1050,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1750,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 2100,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 2450,
           "direction": "up"
         }
       ],
@@ -4774,10 +5632,9 @@
     },
     {
       "type": "chord",
-      "startMs": 214939,
-      "durationMs": 2226,
+      "startMs": 212440,
+      "durationMs": 1490,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -4790,23 +5647,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 372,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 559,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 931,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1118,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1304,
           "direction": "up"
         }
       ],
@@ -4815,10 +5672,9 @@
     },
     {
       "type": "chord",
-      "startMs": 217165,
-      "durationMs": 2226,
+      "startMs": 213930,
+      "durationMs": 1490,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -4831,23 +5687,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 372,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 559,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 931,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 1118,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 1304,
           "direction": "up"
         }
       ],
@@ -4855,10 +5711,9 @@
     },
     {
       "type": "chord",
-      "startMs": 219391,
-      "durationMs": 2226,
+      "startMs": 215420,
+      "durationMs": 5600,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -4871,23 +5726,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 1400,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 2100,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 3500,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 4200,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 4900,
           "direction": "up"
         }
       ],
@@ -4896,10 +5751,9 @@
     },
     {
       "type": "chord",
-      "startMs": 221617,
-      "durationMs": 2226,
+      "startMs": 221020,
+      "durationMs": 2740,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4912,23 +5766,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 685,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 1028,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 1712,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 2055,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 2398,
           "direction": "up"
         }
       ],
@@ -4937,10 +5791,9 @@
     },
     {
       "type": "chord",
-      "startMs": 223843,
-      "durationMs": 2226,
+      "startMs": 223760,
+      "durationMs": 3220,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -4953,23 +5806,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 805,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
+          "offsetMs": 1208,
           "direction": "up"
         },
         {
-          "offsetMs": 1391,
+          "offsetMs": 2012,
           "direction": "up"
         },
         {
-          "offsetMs": 1670,
+          "offsetMs": 2415,
           "direction": "down"
         },
         {
-          "offsetMs": 1948,
+          "offsetMs": 2818,
           "direction": "up"
         }
       ],
@@ -4978,10 +5831,9 @@
     },
     {
       "type": "chord",
-      "startMs": 226070,
-      "durationMs": 2226,
+      "startMs": 230000,
+      "durationMs": 1350,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -4994,23 +5846,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 338,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1391,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1670,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1948,
+          "offsetMs": 506,
           "direction": "up"
         }
       ],
@@ -5019,10 +5859,9 @@
     },
     {
       "type": "chord",
-      "startMs": 228296,
-      "durationMs": 2226,
+      "startMs": 231350,
+      "durationMs": 1350,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -5035,23 +5874,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 338,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1391,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1670,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1948,
+          "offsetMs": 506,
           "direction": "up"
         }
       ],
@@ -5060,10 +5887,9 @@
     },
     {
       "type": "chord",
-      "startMs": 230522,
-      "durationMs": 2226,
+      "startMs": 232700,
+      "durationMs": 570,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -5076,23 +5902,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 142,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1391,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1670,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1948,
+          "offsetMs": 214,
           "direction": "up"
         }
       ],
@@ -5101,10 +5915,9 @@
     },
     {
       "type": "chord",
-      "startMs": 232748,
-      "durationMs": 2226,
+      "startMs": 233270,
+      "durationMs": 650,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -5117,23 +5930,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 557,
+          "offsetMs": 162,
           "direction": "down"
         },
         {
-          "offsetMs": 835,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1391,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1670,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1948,
+          "offsetMs": 244,
           "direction": "up"
         }
       ],
@@ -5142,10 +5943,9 @@
     },
     {
       "type": "chord",
-      "startMs": 234974,
-      "durationMs": 2226,
+      "startMs": 233920,
+      "durationMs": 400,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -5156,26 +5956,6 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 557,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 835,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1391,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1670,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1948,
-          "direction": "up"
         }
       ],
       "sectionId": "chorus3",
@@ -5183,10 +5963,9 @@
     },
     {
       "type": "chord",
-      "startMs": 237200,
-      "durationMs": 1749,
+      "startMs": 234320,
+      "durationMs": 400,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -5197,26 +5976,6 @@
         {
           "offsetMs": 0,
           "direction": "down"
-        },
-        {
-          "offsetMs": 437,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 656,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1093,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1312,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1530,
-          "direction": "up"
         }
       ],
       "sectionId": "outro",
@@ -5224,10 +5983,9 @@
     },
     {
       "type": "chord",
-      "startMs": 238949,
-      "durationMs": 1749,
+      "startMs": 234720,
+      "durationMs": 527,
       "label": "G",
-      "color": "#4A7BC8",
       "frets": [
         0,
         2,
@@ -5240,23 +5998,11 @@
           "direction": "down"
         },
         {
-          "offsetMs": 437,
+          "offsetMs": 132,
           "direction": "down"
         },
         {
-          "offsetMs": 656,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1093,
-          "direction": "up"
-        },
-        {
-          "offsetMs": 1312,
-          "direction": "down"
-        },
-        {
-          "offsetMs": 1530,
+          "offsetMs": 198,
           "direction": "up"
         }
       ],
@@ -5265,10 +6011,9 @@
     },
     {
       "type": "chord",
-      "startMs": 240698,
-      "durationMs": 1749,
+      "startMs": 236102,
+      "durationMs": 2182,
       "label": "Am",
-      "color": "#C45C8A",
       "frets": [
         2,
         0,
@@ -5281,23 +6026,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 437,
+          "offsetMs": 546,
           "direction": "down"
         },
         {
-          "offsetMs": 656,
+          "offsetMs": 818,
           "direction": "up"
         },
         {
-          "offsetMs": 1093,
+          "offsetMs": 1364,
           "direction": "up"
         },
         {
-          "offsetMs": 1312,
+          "offsetMs": 1636,
           "direction": "down"
         },
         {
-          "offsetMs": 1530,
+          "offsetMs": 1909,
           "direction": "up"
         }
       ],
@@ -5305,10 +6050,9 @@
     },
     {
       "type": "chord",
-      "startMs": 242447,
-      "durationMs": 1749,
+      "startMs": 238284,
+      "durationMs": 2181,
       "label": "F",
-      "color": "#E07A3D",
       "frets": [
         2,
         0,
@@ -5321,23 +6065,23 @@
           "direction": "down"
         },
         {
-          "offsetMs": 437,
+          "offsetMs": 545,
           "direction": "down"
         },
         {
-          "offsetMs": 656,
+          "offsetMs": 818,
           "direction": "up"
         },
         {
-          "offsetMs": 1093,
+          "offsetMs": 1363,
           "direction": "up"
         },
         {
-          "offsetMs": 1312,
+          "offsetMs": 1636,
           "direction": "down"
         },
         {
-          "offsetMs": 1530,
+          "offsetMs": 1908,
           "direction": "up"
         }
       ],
@@ -5345,10 +6089,9 @@
     },
     {
       "type": "chord",
-      "startMs": 244196,
-      "durationMs": 1749,
+      "startMs": 240465,
+      "durationMs": 2182,
       "label": "C",
-      "color": "#3D9B6E",
       "frets": [
         0,
         0,
@@ -5361,27 +6104,33 @@
           "direction": "down"
         },
         {
-          "offsetMs": 437,
+          "offsetMs": 546,
           "direction": "down"
         },
         {
-          "offsetMs": 656,
+          "offsetMs": 818,
           "direction": "up"
         },
         {
-          "offsetMs": 1093,
+          "offsetMs": 1364,
           "direction": "up"
         },
         {
-          "offsetMs": 1312,
+          "offsetMs": 1636,
           "direction": "down"
         },
         {
-          "offsetMs": 1530,
+          "offsetMs": 1909,
           "direction": "up"
         }
       ],
       "sectionId": "outro"
     }
-  ]
+  ],
+  "artist": "Ed Sheeran · MunsonCovers uke lesson (C)",
+  "audio": {
+    "src": "/audio/photograph.mp3",
+    "offsetMs": 0,
+    "volume": 0.9
+  }
 }

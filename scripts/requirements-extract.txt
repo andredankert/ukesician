@@ -1,0 +1,2 @@
+# Optional deps for scripts/extract_uke.py
+faster-whisper>=1.0.0

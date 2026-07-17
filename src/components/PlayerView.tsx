@@ -14,7 +14,7 @@ interface PlayerViewProps {
 }
 
 function resolveSong(rawSong: Song): Song {
-  return loadSongEdit(rawSong.id) ?? prepareEditableSong(rawSong);
+  return loadSongEdit(rawSong.id, rawSong.revision) ?? prepareEditableSong(rawSong);
 }
 
 export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
@@ -27,7 +27,7 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
   const [undoSong, setUndoSong] = useState<Song | null>(null);
   const saveTimer = useRef<number | null>(null);
   const loopTouched = useRef(false);
-  const musicPrimed = useRef<string | null>(null);
+  const autoStarted = useRef(false);
   const editMode = settingsOpen;
 
   useEffect(() => {
@@ -37,20 +37,25 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
     setUndoSong(null);
     setSavedHint(hasSongEdit(rawSong.id));
     loopTouched.current = false;
-    musicPrimed.current = null;
+    autoStarted.current = false;
   }, [rawSong]);
 
-  const persistSong = useCallback((next: Song, recordUndo = true) => {
-    setSong((prev) => {
-      if (recordUndo) setUndoSong(prev);
-      return next;
-    });
-    if (saveTimer.current != null) window.clearTimeout(saveTimer.current);
-    saveTimer.current = window.setTimeout(() => {
-      saveSongEdit(next);
-      setSavedHint(true);
-    }, 200);
-  }, []);
+  const persistSong = useCallback(
+    (next: Song, recordUndo = true) => {
+      const withRevision =
+        rawSong.revision != null ? { ...next, revision: rawSong.revision } : next;
+      setSong((prev) => {
+        if (recordUndo) setUndoSong(prev);
+        return withRevision;
+      });
+      if (saveTimer.current != null) window.clearTimeout(saveTimer.current);
+      saveTimer.current = window.setTimeout(() => {
+        saveSongEdit(withRevision);
+        setSavedHint(true);
+      }, 200);
+    },
+    [rawSong.revision],
+  );
 
   useEffect(() => {
     return () => {
@@ -79,10 +84,12 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
     speed: playback.speed,
   });
 
+  // Auto-start playback when opening a song (music unlock happens on menu click).
   useEffect(() => {
-    if (musicPrimed.current === song.id) return;
-    musicPrimed.current = song.id;
-    if (!music.enabled) void music.setEnabled(true);
+    if (autoStarted.current) return;
+    autoStarted.current = true;
+    playback.setPlaying(true);
+    if (music.hasFile && !music.enabled) void music.setEnabled(true);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [song.id]);
 
@@ -98,10 +105,23 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
     setSelected(null);
   };
 
+  /** Chord under/before the playhead, or selected chord if any. */
+  const breakChordIndex = (() => {
+    if (selected?.kind === 'chord') return selected.index;
+    const t = playback.timeMs;
+    let best = -1;
+    for (let i = 0; i < song.events.length; i++) {
+      const e = song.events[i];
+      if (e.startMs <= t) best = i;
+      else break;
+    }
+    return best >= 0 ? best : song.events.length > 0 ? 0 : -1;
+  })();
+
   const toggleSettings = () => {
     setSettingsOpen((open) => {
       const next = !open;
-      setSelected(null);
+      if (!next) setSelected(null);
       if (next) playback.setPlaying(false);
       return next;
     });
@@ -143,16 +163,6 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
           <button
             type="button"
             className="icon-btn icon-only"
-            onClick={undo}
-            disabled={!undoSong}
-            aria-label="Undo last edit"
-            title="Undo last edit"
-          >
-            ↶
-          </button>
-          <button
-            type="button"
-            className="icon-btn icon-only"
             onClick={playback.restart}
             aria-label="Restart"
           >
@@ -169,7 +179,7 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
           editMode={editMode}
           selected={selected}
           onSelect={setSelected}
-          onSongChange={(next) => persistSong(next, true)}
+          onSongChange={(next, recordUndo = true) => persistSong(next, recordUndo)}
           onSeek={playback.seek}
           onTap={() => {
             if (editMode) playback.setPlaying(false);
@@ -195,14 +205,28 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
             <button
               type="button"
               className="chip-btn"
-              disabled={selected?.kind !== 'chord'}
+              disabled={breakChordIndex < 0}
               onClick={() => {
-                if (selected?.kind !== 'chord') return;
-                persistSong(insertBreakAfterChord(song, selected.index, 500), true);
+                if (breakChordIndex < 0) return;
+                persistSong(insertBreakAfterChord(song, breakChordIndex, 500), true);
               }}
-              title="Insert a 0.5s break after the selected chord"
+              title={
+                selected?.kind === 'chord'
+                  ? 'Insert a 0.5s break after the selected chord'
+                  : 'Insert a 0.5s break after the chord at the playhead'
+              }
             >
               + Break
+            </button>
+
+            <button
+              type="button"
+              className="chip-btn"
+              onClick={undo}
+              disabled={!undoSong}
+              title="Undo last edit"
+            >
+              ↶ Undo
             </button>
           </div>
         )}
