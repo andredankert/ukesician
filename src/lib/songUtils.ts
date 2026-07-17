@@ -144,3 +144,283 @@ export function timingPoints(song: Song): number[] {
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
+
+/**
+ * Expand phrase lyrics into one timed block per word so they can be
+ * dragged independently in edit mode. Prefers chord.lyric phrases when present.
+ */
+export function expandToWordLyrics(song: Song): LyricLine[] {
+  const existing = song.lyrics ?? [];
+  const mostlyWords =
+    existing.length > 0 &&
+    existing.filter((l) => l.text.trim().split(/\s+/).length === 1).length >=
+      existing.length * 0.7;
+
+  if (mostlyWords) {
+    return existing.map((l) => ({
+      ...l,
+      endMs: l.endMs ?? song.durationMs,
+    }));
+  }
+
+  const words: LyricLine[] = [];
+
+  const chordPhrases = song.events.filter(
+    (e): e is Extract<SongEvent, { type: 'chord' }> => e.type === 'chord' && Boolean(e.lyric?.trim()),
+  );
+
+  if (chordPhrases.length) {
+    for (const chord of chordPhrases) {
+      const parts = chord.lyric!.trim().split(/\s+/).filter(Boolean);
+      if (!parts.length) continue;
+      const slice = chord.durationMs / parts.length;
+      parts.forEach((text, i) => {
+        const startMs = Math.round(chord.startMs + i * slice);
+        words.push({
+          startMs,
+          endMs: Math.round(startMs + slice),
+          text,
+          sectionId: chord.sectionId,
+        });
+      });
+    }
+    return words;
+  }
+
+  for (const line of existing) {
+    const parts = line.text.trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) continue;
+    const end = line.endMs ?? song.durationMs;
+    const span = Math.max(1, end - line.startMs);
+    const slice = span / parts.length;
+    parts.forEach((text, i) => {
+      const startMs = Math.round(line.startMs + i * slice);
+      words.push({
+        startMs,
+        endMs: Math.round(startMs + slice),
+        text,
+        sectionId: line.sectionId,
+      });
+    });
+  }
+
+  return words;
+}
+
+/** Strip in-chord lyric strings once words live in lyrics[] (avoids duplicate UI). */
+export function stripChordLyrics(song: Song): Song {
+  return {
+    ...song,
+    events: song.events.map((e) => {
+      if (e.type !== 'chord' || !e.lyric) return e;
+      const { lyric: _lyric, ...rest } = e;
+      return rest;
+    }),
+  };
+}
+
+export function prepareEditableSong(raw: Song): Song {
+  const prepared = prepareSong(raw);
+  const words = expandToWordLyrics(prepared);
+  return stripChordLyrics({
+    ...prepared,
+    lyrics: words,
+  });
+}
+
+interface TimedBlock {
+  /** Index in the source array */
+  index: number;
+  start: number;
+  end: number;
+}
+
+const MIN_EVENT_MS = 80;
+const MIN_LYRIC_MS = 40;
+
+/**
+ * After placing one block, cascade so nothing overlaps:
+ * later blocks are pushed right, earlier blocks are pushed left.
+ */
+function cascadeNoOverlap(blocks: TimedBlock[], movedPos: number): TimedBlock[] {
+  const next = blocks.map((b) => ({ ...b }));
+
+  // Push forward (right)
+  for (let i = movedPos + 1; i < next.length; i++) {
+    if (next[i].start < next[i - 1].end) {
+      const shift = next[i - 1].end - next[i].start;
+      next[i].start += shift;
+      next[i].end += shift;
+    }
+  }
+
+  // Push backward (left)
+  for (let i = movedPos - 1; i >= 0; i--) {
+    if (next[i].end > next[i + 1].start) {
+      const shift = next[i].end - next[i + 1].start;
+      next[i].start -= shift;
+      next[i].end -= shift;
+    }
+  }
+
+  // Keep timeline non-negative: if anything went below 0, shift the whole chain right
+  const minStart = Math.min(...next.map((b) => b.start));
+  if (minStart < 0) {
+    const fix = -minStart;
+    for (const b of next) {
+      b.start += fix;
+      b.end += fix;
+    }
+  }
+
+  return next;
+}
+
+function applyEventBlocks(song: Song, blocks: TimedBlock[]): Song {
+  const byIndex = new Map(blocks.map((b) => [b.index, b]));
+  let maxEnd = 0;
+  const events = song.events.map((event, i) => {
+    const b = byIndex.get(i);
+    if (!b) return event;
+    maxEnd = Math.max(maxEnd, b.end);
+    return {
+      ...event,
+      startMs: Math.round(b.start),
+      durationMs: Math.max(MIN_EVENT_MS, Math.round(b.end - b.start)),
+    };
+  });
+  return {
+    ...song,
+    events,
+    durationMs: Math.max(song.durationMs, Math.round(maxEnd) + 1),
+  };
+}
+
+function applyLyricBlocks(song: Song, blocks: TimedBlock[]): Song {
+  const byIndex = new Map(blocks.map((b) => [b.index, b]));
+  let maxEnd = 0;
+  const lyrics = (song.lyrics ?? []).map((line, i) => {
+    const b = byIndex.get(i);
+    if (!b) return line;
+    maxEnd = Math.max(maxEnd, b.end);
+    return {
+      ...line,
+      startMs: Math.round(b.start),
+      endMs: Math.max(Math.round(b.start) + MIN_LYRIC_MS, Math.round(b.end)),
+    };
+  });
+  return {
+    ...song,
+    lyrics,
+    durationMs: Math.max(song.durationMs, Math.round(maxEnd) + 1),
+  };
+}
+
+/**
+ * Move/resize a chord/note. Neighbors are pushed on contact (no overlap, no jumping over).
+ */
+export function patchEvent(
+  song: Song,
+  index: number,
+  patch: Partial<Pick<SongEvent, 'startMs' | 'durationMs'>>,
+): Song {
+  const event = song.events[index];
+  if (!event) return song;
+
+  const ordered: TimedBlock[] = song.events
+    .map((e, i) => ({
+      index: i,
+      start: e.startMs,
+      end: e.startMs + e.durationMs,
+    }))
+    .sort((a, b) => a.start - b.start || a.index - b.index);
+
+  const movedPos = ordered.findIndex((b) => b.index === index);
+  if (movedPos < 0) return song;
+
+  const duration = Math.max(MIN_EVENT_MS, patch.durationMs ?? event.durationMs);
+  let start = patch.startMs ?? event.startMs;
+  let end = start + duration;
+
+  // If only duration changed with start fixed (resize-right), keep start
+  if (patch.startMs == null && patch.durationMs != null) {
+    start = event.startMs;
+    end = start + duration;
+  }
+  // If start moved with end implied by duration
+  if (patch.startMs != null && patch.durationMs != null) {
+    start = patch.startMs;
+    end = start + duration;
+  }
+
+  ordered[movedPos] = { index, start, end };
+  const resolved = cascadeNoOverlap(ordered, movedPos);
+  return applyEventBlocks(song, resolved);
+}
+
+/**
+ * Move/resize a lyric word. Neighbors are pushed on contact (no overlap, no jumping over).
+ */
+export function patchLyric(
+  song: Song,
+  index: number,
+  patch: Partial<Pick<LyricLine, 'startMs' | 'endMs'>>,
+): Song {
+  const lyrics = song.lyrics ?? [];
+  const line = lyrics[index];
+  if (!line) return song;
+
+  const ordered: TimedBlock[] = lyrics
+    .map((l, i) => ({
+      index: i,
+      start: l.startMs,
+      end: l.endMs ?? l.startMs + MIN_LYRIC_MS,
+    }))
+    .sort((a, b) => a.start - b.start || a.index - b.index);
+
+  const movedPos = ordered.findIndex((b) => b.index === index);
+  if (movedPos < 0) return song;
+
+  const old = ordered[movedPos];
+  let start = patch.startMs ?? old.start;
+  let end = patch.endMs ?? old.end;
+  if (end - start < MIN_LYRIC_MS) {
+    if (patch.endMs == null && patch.startMs != null) {
+      end = start + (old.end - old.start);
+    } else if (patch.startMs == null && patch.endMs != null) {
+      start = end - Math.max(MIN_LYRIC_MS, old.end - old.start);
+    } else {
+      end = start + MIN_LYRIC_MS;
+    }
+  }
+
+  ordered[movedPos] = { index, start, end };
+  const resolved = cascadeNoOverlap(ordered, movedPos);
+  return applyLyricBlocks(song, resolved);
+}
+
+/** Insert a silent break after a chord by shifting later events/lyrics. */
+export function insertBreakAfterChord(song: Song, chordIndex: number, breakMs: number): Song {
+  const chord = song.events[chordIndex];
+  if (!chord || breakMs <= 0) return song;
+  const cut = chord.startMs + chord.durationMs;
+  return {
+    ...song,
+    durationMs: song.durationMs + breakMs,
+    events: song.events.map((e, i) =>
+      i > chordIndex && e.startMs >= cut - 1 ? { ...e, startMs: e.startMs + breakMs } : e,
+    ),
+    lyrics: (song.lyrics ?? []).map((l) =>
+      l.startMs >= cut - 1
+        ? {
+            ...l,
+            startMs: l.startMs + breakMs,
+            endMs: (l.endMs ?? l.startMs + 200) + breakMs,
+          }
+        : l,
+    ),
+    sections: song.sections?.map((s) =>
+      s.startMs >= cut ? { ...s, startMs: s.startMs + breakMs } : s,
+    ),
+  };
+}

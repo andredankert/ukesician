@@ -1,9 +1,12 @@
-import { useMemo } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Song } from '../types/song';
-import { prepareSong } from '../lib/songUtils';
+import { insertBreakAfterChord, prepareEditableSong } from '../lib/songUtils';
+import { clearSongEdit, hasSongEdit, loadSongEdit, saveSongEdit } from '../lib/songStorage';
 import { usePlayback } from '../hooks/usePlayback';
 import { useMusicOverlay } from '../hooks/useMusicOverlay';
+import { useWaveform } from '../hooks/useWaveform';
 import { FretboardCanvas } from './FretboardCanvas';
+import { SpeedControl } from './SpeedControl';
 import { Timeline } from './Timeline';
 
 interface PlayerViewProps {
@@ -11,10 +14,40 @@ interface PlayerViewProps {
   onExit: () => void;
 }
 
-const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5];
+function resolveSong(rawSong: Song): Song {
+  return loadSongEdit(rawSong.id) ?? prepareEditableSong(rawSong);
+}
 
 export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
-  const song = useMemo(() => prepareSong(rawSong), [rawSong]);
+  const [song, setSong] = useState(() => resolveSong(rawSong));
+  const [editMode, setEditMode] = useState(false);
+  const [selected, setSelected] = useState<{ kind: 'chord' | 'lyric'; index: number } | null>(
+    null,
+  );
+  const [savedHint, setSavedHint] = useState(hasSongEdit(rawSong.id));
+  const saveTimer = useRef<number | null>(null);
+
+  useEffect(() => {
+    setSong(resolveSong(rawSong));
+    setSelected(null);
+    setEditMode(false);
+    setSavedHint(hasSongEdit(rawSong.id));
+  }, [rawSong]);
+
+  const persistSong = useCallback((next: Song) => {
+    setSong(next);
+    if (saveTimer.current != null) window.clearTimeout(saveTimer.current);
+    saveTimer.current = window.setTimeout(() => {
+      saveSongEdit(next);
+      setSavedHint(true);
+    }, 200);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (saveTimer.current != null) window.clearTimeout(saveTimer.current);
+    };
+  }, []);
 
   const defaultLoopEnd = useMemo(
     () => Math.min(song.durationMs, song.sections?.[1]?.startMs ?? song.durationMs * 0.35),
@@ -33,10 +66,16 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
     speed: playback.speed,
   });
 
-  const cycleSpeed = () => {
-    const idx = SPEEDS.indexOf(playback.speed);
-    const next = SPEEDS[(idx + 1) % SPEEDS.length];
-    playback.setSpeed(next);
+  const { peaks } = useWaveform(song.audio?.src);
+
+  const speedPct = Math.round(playback.speed * 100);
+
+  const resetEdits = () => {
+    clearSongEdit(rawSong.id);
+    setSong(prepareEditableSong(rawSong));
+    setSelected(null);
+    setSavedHint(false);
+    playback.setPlaying(false);
   };
 
   return (
@@ -48,7 +87,8 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
         <div className="player-title-block">
           <h2>{song.title}</h2>
           <p>
-            {song.bpm} BPM · {song.timeSignature[0]}/{song.timeSignature[1]} · {playback.speed}×
+            {song.bpm} BPM · {song.timeSignature[0]}/{song.timeSignature[1]} · {speedPct}%
+            {savedHint ? ' · saved' : ''}
           </p>
         </div>
         <button type="button" className="icon-btn" onClick={playback.restart} aria-label="Restart">
@@ -57,7 +97,18 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
       </header>
 
       <div className="player-stage">
-        <FretboardCanvas song={song} timeMs={playback.timeMs} />
+        <FretboardCanvas
+          song={song}
+          timeMs={playback.timeMs}
+          playing={playback.playing}
+          editMode={editMode}
+          waveform={peaks}
+          selected={selected}
+          onSelect={setSelected}
+          onSongChange={persistSong}
+          onSeek={playback.seek}
+          onPause={() => playback.setPlaying(false)}
+        />
       </div>
 
       <footer className="player-controls">
@@ -71,9 +122,7 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
             {playback.playing ? '❚❚' : '▶'}
           </button>
 
-          <button type="button" className="chip-btn" onClick={cycleSpeed}>
-            Speed {playback.speed}×
-          </button>
+          <SpeedControl speed={playback.speed} onChange={playback.setSpeed} />
 
           <button
             type="button"
@@ -95,7 +144,52 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
           >
             {playback.loopEnabled ? 'Loop on' : 'Loop off'}
           </button>
+
+          <button
+            type="button"
+            className={`chip-btn ${editMode ? 'active' : ''}`}
+            onClick={() => {
+              setEditMode((v) => !v);
+              setSelected(null);
+              playback.setPlaying(false);
+            }}
+          >
+            {editMode ? 'Done' : 'Edit'}
+          </button>
+
+          {editMode && (
+            <button
+              type="button"
+              className="chip-btn"
+              disabled={selected?.kind !== 'chord'}
+              onClick={() => {
+                if (selected?.kind !== 'chord') return;
+                persistSong(insertBreakAfterChord(song, selected.index, 500));
+              }}
+              title="Insert a 0.5s break after the selected chord"
+            >
+              + Break
+            </button>
+          )}
+
+          {editMode && savedHint && (
+            <button
+              type="button"
+              className="chip-btn"
+              onClick={resetEdits}
+              title="Clear saved edits and restore the bundled song"
+            >
+              Reset
+            </button>
+          )}
         </div>
+
+        {editMode && (
+          <p className="loop-hint">
+            Drag the roll to scroll. Tap to pause. Drag blocks to move, edges to stretch, + Break for
+            a gap. Edits are saved on this device automatically.
+          </p>
+        )}
 
         <Timeline
           song={song}
@@ -110,7 +204,7 @@ export function PlayerView({ song: rawSong, onExit }: PlayerViewProps) {
           }}
         />
 
-        {playback.loopEnabled && (
+        {playback.loopEnabled && !editMode && (
           <p className="loop-hint">
             Drag the green window (or its edges) to set a practice range. Playback repeats inside it.
           </p>

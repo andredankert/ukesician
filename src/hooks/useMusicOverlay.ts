@@ -219,7 +219,7 @@ export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOp
     const target = clamp(rawTarget, 0, duration ?? rawTarget);
 
     try {
-      audio.playbackRate = clamp(speedRef.current, 0.5, 1.5);
+      audio.playbackRate = clamp(speedRef.current, 0.25, 2);
       if (forceSeek || Math.abs(audio.currentTime - target) > 0.12) {
         audio.currentTime = target;
       }
