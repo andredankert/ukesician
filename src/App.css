@@ -101,9 +101,33 @@
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
-  gap: 10px;
-  padding: calc(10px + var(--safe-top)) 12px 8px;
+  gap: 8px;
+  padding: calc(8px + var(--safe-top)) 10px 6px;
   background: rgba(8, 18, 14, 0.45);
+}
+
+.player-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.icon-btn.icon-only {
+  min-width: 40px;
+  width: 40px;
+  padding: 8px 0;
+  font-size: 1.05rem;
+}
+
+.icon-btn.active {
+  background: rgba(95, 217, 138, 0.22);
+  border: 1px solid var(--loop-border);
+  color: #b8ffd0;
+}
+
+.icon-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
 }
 
 .player-title-block {

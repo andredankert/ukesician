@@ -17,12 +17,12 @@ export interface FretboardCanvasProps {
   timeMs: number;
   playing: boolean;
   editMode: boolean;
-  waveform: Float32Array | null;
   selected: { kind: 'chord' | 'lyric'; index: number } | null;
   onSelect: (sel: { kind: 'chord' | 'lyric'; index: number } | null) => void;
   onSongChange: (song: Song) => void;
   onSeek: (ms: number) => void;
-  onPause: () => void;
+  /** Tap with little/no drag */
+  onTap: () => void;
 }
 
 function techniqueBadge(technique?: string): string | null {
@@ -73,12 +73,11 @@ export function FretboardCanvas({
   timeMs,
   playing,
   editMode,
-  waveform,
   selected,
   onSelect,
   onSongChange,
   onSeek,
-  onPause,
+  onTap,
 }: FretboardCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const points = useRef(timingPoints(song));
@@ -132,21 +131,17 @@ export function FretboardCanvas({
 
       const fragments = lyricFragments(song);
       const hasLyrics = fragments.length > 0;
-      const hasWave = Boolean(waveform?.length);
-      const waveH = hasWave ? Math.min(56, height * 0.14) : 0;
       const lyricsBand = hasLyrics ? Math.min(78, height * 0.18) : 0;
 
-      const waveTop = 10;
-      const waveBottom = waveTop + waveH;
-      const trackTop = (hasWave ? waveBottom + 8 : height * 0.12) + (hasWave ? 0 : 8);
+      const trackTop = height * 0.14;
       const trackBottom = height - 14 - lyricsBand - (hasLyrics ? 6 : 0);
       const trackHeight = Math.max(72, trackBottom - trackTop);
       const lyricTop = trackBottom + 6;
       const lyricBottom = lyricTop + lyricsBand;
 
       layoutRef.current = {
-        waveTop,
-        waveBottom,
+        waveTop: 0,
+        waveBottom: 0,
         trackTop,
         trackBottom: trackTop + trackHeight,
         lyricTop,
@@ -168,11 +163,6 @@ export function FretboardCanvas({
       const beatMs = 60000 / song.bpm;
       const barMs = beatMs * song.timeSignature[0];
       const scrollX = PLAYHEAD_X - timeMs * PX_PER_MS;
-
-      // Waveform above chords
-      if (hasWave && waveform) {
-        drawWaveform(ctx, song, waveform, scrollX, waveTop, waveH, width, timeMs);
-      }
 
       ctx.save();
       ctx.beginPath();
@@ -218,7 +208,7 @@ export function FretboardCanvas({
       ctx.strokeStyle = 'rgba(255,255,255,0.4)';
       ctx.lineWidth = 2;
       ctx.beginPath();
-      ctx.moveTo(PLAYHEAD_X, hasWave ? waveTop : trackTop - 10);
+      ctx.moveTo(PLAYHEAD_X, trackTop - 10);
       ctx.lineTo(PLAYHEAD_X, lyricBottom || trackTop + trackHeight + 10);
       ctx.stroke();
 
@@ -271,7 +261,7 @@ export function FretboardCanvas({
       cancelAnimationFrame(raf);
       ro.disconnect();
     };
-  }, [song, timeMs, editMode, waveform, selected, playing]);
+  }, [song, timeMs, editMode, selected, playing]);
 
   // Pointer interactions: scrub / edit / tap-to-pause
   useEffect(() => {
@@ -419,8 +409,7 @@ export function FretboardCanvas({
         // ignore
       }
       if (!drag.moved) {
-        // Tap → pause (and keep selection if we tapped a block)
-        onPause();
+        onTap();
       }
     };
 
@@ -434,7 +423,7 @@ export function FretboardCanvas({
       canvas.removeEventListener('pointerup', onUp);
       canvas.removeEventListener('pointercancel', onUp);
     };
-  }, [onSeek, onPause, onSongChange, onSelect]);
+  }, [onSeek, onTap, onSongChange, onSelect]);
 
   return (
     <canvas
@@ -454,49 +443,6 @@ export function useInsertBreak(
     if (!selected || selected.kind !== 'chord') return;
     onSongChange(insertBreakAfterChord(song, selected.index, 500));
   };
-}
-
-function drawWaveform(
-  ctx: CanvasRenderingContext2D,
-  song: Song,
-  peaks: Float32Array,
-  scrollX: number,
-  top: number,
-  height: number,
-  width: number,
-  timeMs: number,
-) {
-  const audioOffset = song.audio?.offsetMs ?? 0;
-  // Audio sample 0 maps to timeline time = -audioOffset
-  const audioStartMs = -audioOffset;
-  const audioDurMs = song.durationMs - audioStartMs;
-  const mid = top + height / 2;
-
-  ctx.fillStyle = 'rgba(8, 18, 14, 0.55)';
-  ctx.fillRect(0, top, width, height);
-
-  const first = Math.max(0, Math.floor((-scrollX - audioStartMs * PX_PER_MS) / (audioDurMs * PX_PER_MS) * peaks.length));
-  const last = Math.min(
-    peaks.length,
-    Math.ceil((width - scrollX - audioStartMs * PX_PER_MS) / (audioDurMs * PX_PER_MS) * peaks.length) + 1,
-  );
-
-  ctx.strokeStyle = 'rgba(232, 168, 56, 0.75)';
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  for (let i = first; i < last; i++) {
-    const t = audioStartMs + (i / peaks.length) * audioDurMs;
-    const x = scrollX + t * PX_PER_MS;
-    const amp = peaks[i] * (height * 0.45);
-    ctx.moveTo(x, mid - amp);
-    ctx.lineTo(x, mid + amp);
-  }
-  ctx.stroke();
-
-  // Playhead glow on wave
-  ctx.fillStyle = 'rgba(255,255,255,0.15)';
-  ctx.fillRect(PLAYHEAD_X - 1, top, 2, height);
-  void timeMs;
 }
 
 function drawLyricLane(

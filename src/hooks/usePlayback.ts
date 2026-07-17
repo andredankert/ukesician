@@ -19,14 +19,14 @@ export function usePlayback({ durationMs, initialLoopEndMs }: UsePlaybackOptions
   const [timeMs, setTimeMs] = useState(0);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
-  const [loopEnabled, setLoopEnabled] = useState(false);
+  const [loopEnabled, setLoopEnabled] = useState(true);
   const [loopStartMs, setLoopStartMs] = useState(0);
   const [loopEndMs, setLoopEndMs] = useState(initialLoopEndMs ?? durationMs);
 
   const timeRef = useRef(0);
   const playingRef = useRef(false);
   const speedRef = useRef(1);
-  const loopRef = useRef({ enabled: false, start: 0, end: durationMs });
+  const loopRef = useRef({ enabled: true, start: 0, end: durationMs });
   const rafRef = useRef<number | null>(null);
   const lastTsRef = useRef<number | null>(null);
 

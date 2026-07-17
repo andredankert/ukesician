@@ -122,7 +122,7 @@ function playPluck(
  * - With `song.audio.src`: plays that file; seek/loop/speed stay synced to the timeline.
  */
 export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOptions) {
-  const [enabled, setEnabled] = useState(false);
+  const [enabled, setEnabled] = useState(true);
 
   const triggers = useMemo(() => buildTriggers(song), [song]);
   const triggersRef = useRef(triggers);
@@ -133,7 +133,7 @@ export function useMusicOverlay({ song, timeMs, playing, speed }: MusicOverlayOp
   const masterRef = useRef<GainNode | null>(null);
   const fileRef = useRef<HTMLAudioElement | null>(null);
 
-  const enabledRef = useRef(false);
+  const enabledRef = useRef(true);
   const playingRef = useRef(playing);
   const speedRef = useRef(speed);
   const timeRef = useRef(timeMs);
