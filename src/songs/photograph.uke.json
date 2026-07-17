@@ -1,0 +1,5387 @@
+{
+  "version": 1,
+  "id": "photograph-uke-c",
+  "title": "Photograph",
+  "artist": "Ed Sheeran \u00b7 MunsonCovers uke lesson (C)",
+  "tuning": [
+    "G",
+    "C",
+    "E",
+    "A"
+  ],
+  "bpm": 110,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "durationMs": 245945,
+  "prerollMs": 4364,
+  "audio": {
+    "src": "/audio/photograph.mp3",
+    "offsetMs": 0,
+    "volume": 0.9
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "startMs": 0
+    },
+    {
+      "id": "verse1",
+      "name": "Verse 1",
+      "startMs": 17300
+    },
+    {
+      "id": "pre1",
+      "name": "Pre-Chorus",
+      "startMs": 52000
+    },
+    {
+      "id": "chorus1",
+      "name": "Chorus 1",
+      "startMs": 68000
+    },
+    {
+      "id": "verse2",
+      "name": "Verse 2",
+      "startMs": 88000
+    },
+    {
+      "id": "pre2",
+      "name": "Pre-Chorus",
+      "startMs": 121300
+    },
+    {
+      "id": "chorus2",
+      "name": "Chorus 2",
+      "startMs": 138000
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "startMs": 154000
+    },
+    {
+      "id": "chorus3",
+      "name": "Chorus 3",
+      "startMs": 186000
+    },
+    {
+      "id": "outro",
+      "name": "Outro",
+      "startMs": 237200
+    }
+  ],
+  "lyrics": [
+    {
+      "startMs": 17300,
+      "endMs": 19469,
+      "text": "Loving can hurt",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 19469,
+      "endMs": 21638,
+      "text": "Loving can hurt",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 21638,
+      "endMs": 23807,
+      "text": "sometimes",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 23806,
+      "endMs": 25975,
+      "text": "But it's the",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 25975,
+      "endMs": 28144,
+      "text": "only thing",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 28144,
+      "endMs": 30313,
+      "text": "that I know",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 30312,
+      "endMs": 32481,
+      "text": "When it gets",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 32481,
+      "endMs": 34650,
+      "text": "hard",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 34650,
+      "endMs": 36819,
+      "text": "You know it can get",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 36819,
+      "endMs": 38988,
+      "text": "hard sometimes",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 38988,
+      "endMs": 41157,
+      "text": "It is the",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 41156,
+      "endMs": 43325,
+      "text": "only thing",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 43325,
+      "endMs": 45494,
+      "text": "that makes us",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 45494,
+      "endMs": 47663,
+      "text": "feel alive",
+      "sectionId": "verse1"
+    },
+    {
+      "startMs": 52000,
+      "endMs": 54000,
+      "text": "We keep this love in a",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 54000,
+      "endMs": 56000,
+      "text": "photograph",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 56000,
+      "endMs": 58000,
+      "text": "We made these memories",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 58000,
+      "endMs": 60000,
+      "text": "for ourselves",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 60000,
+      "endMs": 62000,
+      "text": "Where our eyes are never",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 62000,
+      "endMs": 64000,
+      "text": "closing",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 64000,
+      "endMs": 66000,
+      "text": "Hearts are never broken and",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 66000,
+      "endMs": 68000,
+      "text": "time's forever frozen still",
+      "sectionId": "pre1"
+    },
+    {
+      "startMs": 68000,
+      "endMs": 70000,
+      "text": "So you can keep me",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 70000,
+      "endMs": 72000,
+      "text": "inside the pocket of your",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 72000,
+      "endMs": 74000,
+      "text": "ripped jeans",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 74000,
+      "endMs": 76000,
+      "text": "Holdin' me closer 'til our",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 76000,
+      "endMs": 78000,
+      "text": "eyes meet",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 78000,
+      "endMs": 80000,
+      "text": "You won't ever be",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 80000,
+      "endMs": 82000,
+      "text": "alone",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 84000,
+      "endMs": 86000,
+      "text": "Wait for me to",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 86000,
+      "endMs": 88000,
+      "text": "come home",
+      "sectionId": "chorus1"
+    },
+    {
+      "startMs": 88000,
+      "endMs": 90081,
+      "text": "Loving can heal",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 90081,
+      "endMs": 92162,
+      "text": "Loving can mend",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 92162,
+      "endMs": 94243,
+      "text": "your soul",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 94244,
+      "endMs": 96325,
+      "text": "And it's the",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 96325,
+      "endMs": 98406,
+      "text": "only thing",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 98406,
+      "endMs": 100487,
+      "text": "that I know",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 100488,
+      "endMs": 102569,
+      "text": "I swear it will get",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 102569,
+      "endMs": 104650,
+      "text": "easier",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 104650,
+      "endMs": 106731,
+      "text": "Remember that with every",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 106731,
+      "endMs": 108812,
+      "text": "piece of ya",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 108812,
+      "endMs": 110893,
+      "text": "And it's the",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 110894,
+      "endMs": 112975,
+      "text": "only thing",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 112975,
+      "endMs": 115056,
+      "text": "we take with us",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 115056,
+      "endMs": 117137,
+      "text": "when we die",
+      "sectionId": "verse2"
+    },
+    {
+      "startMs": 121300,
+      "endMs": 123388,
+      "text": "We keep this love in a",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 123388,
+      "endMs": 125476,
+      "text": "photograph",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 125475,
+      "endMs": 127563,
+      "text": "We made these memories",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 127562,
+      "endMs": 129650,
+      "text": "for ourselves",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 129650,
+      "endMs": 131738,
+      "text": "Where our eyes are never",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 131738,
+      "endMs": 133826,
+      "text": "closing",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 133825,
+      "endMs": 135913,
+      "text": "Hearts are never broken and",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 135912,
+      "endMs": 138000,
+      "text": "time's forever frozen still",
+      "sectionId": "pre2"
+    },
+    {
+      "startMs": 138000,
+      "endMs": 140000,
+      "text": "So you can keep me",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 140000,
+      "endMs": 142000,
+      "text": "inside the pocket of your",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 142000,
+      "endMs": 144000,
+      "text": "ripped jeans",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 144000,
+      "endMs": 146000,
+      "text": "Holdin' me closer 'til our",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 146000,
+      "endMs": 148000,
+      "text": "eyes meet",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 148000,
+      "endMs": 150000,
+      "text": "You won't ever be",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 150000,
+      "endMs": 152000,
+      "text": "alone",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 152000,
+      "endMs": 154000,
+      "text": "Wait for me to come home",
+      "sectionId": "chorus2"
+    },
+    {
+      "startMs": 154000,
+      "endMs": 156286,
+      "text": "And if you hurt me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 156286,
+      "endMs": 158572,
+      "text": "well that's okay baby",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 158571,
+      "endMs": 160857,
+      "text": "Only words bleed",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 160857,
+      "endMs": 163143,
+      "text": "inside these pages",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 163143,
+      "endMs": 165429,
+      "text": "you just hold me",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 165429,
+      "endMs": 167715,
+      "text": "And I won't ever",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 167714,
+      "endMs": 170000,
+      "text": "let you go",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 172286,
+      "endMs": 174572,
+      "text": "Wait for me to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 174571,
+      "endMs": 176857,
+      "text": "come home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 176857,
+      "endMs": 179143,
+      "text": "Wait for me to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 179143,
+      "endMs": 181429,
+      "text": "come home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 181429,
+      "endMs": 183715,
+      "text": "Wait for me to",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 183714,
+      "endMs": 186000,
+      "text": "come home",
+      "sectionId": "bridge"
+    },
+    {
+      "startMs": 186000,
+      "endMs": 188226,
+      "text": "Oh you can fit me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 188226,
+      "endMs": 190452,
+      "text": "inside the necklace you got",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 190452,
+      "endMs": 192678,
+      "text": "when you were sixteen",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 192678,
+      "endMs": 194904,
+      "text": "Next to your heartbeat",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 194904,
+      "endMs": 197130,
+      "text": "where I should be",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 197130,
+      "endMs": 199356,
+      "text": "Keep it deep within",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 199357,
+      "endMs": 201583,
+      "text": "your soul",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 203809,
+      "endMs": 206035,
+      "text": "And if you hurt me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 206035,
+      "endMs": 208261,
+      "text": "well that's okay baby",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 208261,
+      "endMs": 210487,
+      "text": "Only words bleed",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 210487,
+      "endMs": 212713,
+      "text": "inside these pages",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 212713,
+      "endMs": 214939,
+      "text": "you just hold me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 214939,
+      "endMs": 217165,
+      "text": "I won't ever let you go",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 219391,
+      "endMs": 221617,
+      "text": "When I'm away I will",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 221617,
+      "endMs": 223843,
+      "text": "remember how you kissed me",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 223843,
+      "endMs": 226069,
+      "text": "under the lamppost",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 226070,
+      "endMs": 228296,
+      "text": "Back on Sixth Street",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 228296,
+      "endMs": 230522,
+      "text": "hearing you whisper",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 230522,
+      "endMs": 232748,
+      "text": "through the phone",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 232748,
+      "endMs": 234974,
+      "text": "Wait for me to",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 234974,
+      "endMs": 237200,
+      "text": "come home",
+      "sectionId": "chorus3"
+    },
+    {
+      "startMs": 237200,
+      "endMs": 238949,
+      "text": "Wait for me to",
+      "sectionId": "outro"
+    },
+    {
+      "startMs": 238949,
+      "endMs": 240698,
+      "text": "come home",
+      "sectionId": "outro"
+    }
+  ],
+  "events": [
+    {
+      "type": "chord",
+      "startMs": 0,
+      "durationMs": 2307,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 2307,
+      "durationMs": 2307,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 4613,
+      "durationMs": 2307,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 6920,
+      "durationMs": 2307,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 9227,
+      "durationMs": 2307,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 11533,
+      "durationMs": 2307,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 13840,
+      "durationMs": 2307,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1442,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1730,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2018,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 16147,
+      "durationMs": 1153,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 577,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 865,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 17300,
+      "durationMs": 2169,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "Loving can hurt"
+    },
+    {
+      "type": "chord",
+      "startMs": 19469,
+      "durationMs": 2169,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "Loving can hurt"
+    },
+    {
+      "type": "chord",
+      "startMs": 21638,
+      "durationMs": 2169,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "sometimes"
+    },
+    {
+      "type": "chord",
+      "startMs": 23806,
+      "durationMs": 2169,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "But it's the"
+    },
+    {
+      "type": "chord",
+      "startMs": 25975,
+      "durationMs": 2169,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "only thing"
+    },
+    {
+      "type": "chord",
+      "startMs": 28144,
+      "durationMs": 2169,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "that I know"
+    },
+    {
+      "type": "chord",
+      "startMs": 30312,
+      "durationMs": 2169,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "When it gets"
+    },
+    {
+      "type": "chord",
+      "startMs": 32481,
+      "durationMs": 2169,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "hard"
+    },
+    {
+      "type": "chord",
+      "startMs": 34650,
+      "durationMs": 2169,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "You know it can get"
+    },
+    {
+      "type": "chord",
+      "startMs": 36819,
+      "durationMs": 2169,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "hard sometimes"
+    },
+    {
+      "type": "chord",
+      "startMs": 38988,
+      "durationMs": 2169,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "It is the"
+    },
+    {
+      "type": "chord",
+      "startMs": 41156,
+      "durationMs": 2169,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "only thing"
+    },
+    {
+      "type": "chord",
+      "startMs": 43325,
+      "durationMs": 2169,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "that makes us"
+    },
+    {
+      "type": "chord",
+      "startMs": 45494,
+      "durationMs": 2169,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1",
+      "lyric": "feel alive"
+    },
+    {
+      "type": "chord",
+      "startMs": 47662,
+      "durationMs": 2169,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1"
+    },
+    {
+      "type": "chord",
+      "startMs": 49831,
+      "durationMs": 2169,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 542,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 813,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1355,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1627,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1898,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse1"
+    },
+    {
+      "type": "chord",
+      "startMs": 52000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "We keep this love in a"
+    },
+    {
+      "type": "chord",
+      "startMs": 54000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "photograph"
+    },
+    {
+      "type": "chord",
+      "startMs": 56000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "We made these memories"
+    },
+    {
+      "type": "chord",
+      "startMs": 58000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "for ourselves"
+    },
+    {
+      "type": "chord",
+      "startMs": 60000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "Where our eyes are never"
+    },
+    {
+      "type": "chord",
+      "startMs": 62000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "closing"
+    },
+    {
+      "type": "chord",
+      "startMs": 64000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "Hearts are never broken and"
+    },
+    {
+      "type": "chord",
+      "startMs": 66000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre1",
+      "lyric": "time's forever frozen still"
+    },
+    {
+      "type": "chord",
+      "startMs": 68000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "So you can keep me"
+    },
+    {
+      "type": "chord",
+      "startMs": 70000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "inside the pocket of your"
+    },
+    {
+      "type": "chord",
+      "startMs": 72000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "ripped jeans"
+    },
+    {
+      "type": "chord",
+      "startMs": 74000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "Holdin' me closer 'til our"
+    },
+    {
+      "type": "chord",
+      "startMs": 76000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "eyes meet"
+    },
+    {
+      "type": "chord",
+      "startMs": 78000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "You won't ever be"
+    },
+    {
+      "type": "chord",
+      "startMs": 80000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "alone"
+    },
+    {
+      "type": "chord",
+      "startMs": 82000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1"
+    },
+    {
+      "type": "chord",
+      "startMs": 84000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 86000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus1",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 88000,
+      "durationMs": 2081,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "Loving can heal"
+    },
+    {
+      "type": "chord",
+      "startMs": 90081,
+      "durationMs": 2081,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "Loving can mend"
+    },
+    {
+      "type": "chord",
+      "startMs": 92162,
+      "durationMs": 2081,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "your soul"
+    },
+    {
+      "type": "chord",
+      "startMs": 94244,
+      "durationMs": 2081,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "And it's the"
+    },
+    {
+      "type": "chord",
+      "startMs": 96325,
+      "durationMs": 2081,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "only thing"
+    },
+    {
+      "type": "chord",
+      "startMs": 98406,
+      "durationMs": 2081,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "that I know"
+    },
+    {
+      "type": "chord",
+      "startMs": 100488,
+      "durationMs": 2081,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "I swear it will get"
+    },
+    {
+      "type": "chord",
+      "startMs": 102569,
+      "durationMs": 2081,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "easier"
+    },
+    {
+      "type": "chord",
+      "startMs": 104650,
+      "durationMs": 2081,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "Remember that with every"
+    },
+    {
+      "type": "chord",
+      "startMs": 106731,
+      "durationMs": 2081,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "piece of ya"
+    },
+    {
+      "type": "chord",
+      "startMs": 108812,
+      "durationMs": 2081,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "And it's the"
+    },
+    {
+      "type": "chord",
+      "startMs": 110894,
+      "durationMs": 2081,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "only thing"
+    },
+    {
+      "type": "chord",
+      "startMs": 112975,
+      "durationMs": 2081,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "we take with us"
+    },
+    {
+      "type": "chord",
+      "startMs": 115056,
+      "durationMs": 2081,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2",
+      "lyric": "when we die"
+    },
+    {
+      "type": "chord",
+      "startMs": 117138,
+      "durationMs": 2081,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2"
+    },
+    {
+      "type": "chord",
+      "startMs": 119219,
+      "durationMs": 2081,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 520,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 780,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1301,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1561,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1821,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "verse2"
+    },
+    {
+      "type": "chord",
+      "startMs": 121300,
+      "durationMs": 2088,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "We keep this love in a"
+    },
+    {
+      "type": "chord",
+      "startMs": 123388,
+      "durationMs": 2088,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "photograph"
+    },
+    {
+      "type": "chord",
+      "startMs": 125475,
+      "durationMs": 2088,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "We made these memories"
+    },
+    {
+      "type": "chord",
+      "startMs": 127562,
+      "durationMs": 2088,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "for ourselves"
+    },
+    {
+      "type": "chord",
+      "startMs": 129650,
+      "durationMs": 2088,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "Where our eyes are never"
+    },
+    {
+      "type": "chord",
+      "startMs": 131738,
+      "durationMs": 2088,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "closing"
+    },
+    {
+      "type": "chord",
+      "startMs": 133825,
+      "durationMs": 2088,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "Hearts are never broken and"
+    },
+    {
+      "type": "chord",
+      "startMs": 135912,
+      "durationMs": 2088,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 522,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 783,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1305,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1566,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1827,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "pre2",
+      "lyric": "time's forever frozen still"
+    },
+    {
+      "type": "chord",
+      "startMs": 138000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "So you can keep me"
+    },
+    {
+      "type": "chord",
+      "startMs": 140000,
+      "durationMs": 2000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "inside the pocket of your"
+    },
+    {
+      "type": "chord",
+      "startMs": 142000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "ripped jeans"
+    },
+    {
+      "type": "chord",
+      "startMs": 144000,
+      "durationMs": 2000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "Holdin' me closer 'til our"
+    },
+    {
+      "type": "chord",
+      "startMs": 146000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "eyes meet"
+    },
+    {
+      "type": "chord",
+      "startMs": 148000,
+      "durationMs": 2000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "You won't ever be"
+    },
+    {
+      "type": "chord",
+      "startMs": 150000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "alone"
+    },
+    {
+      "type": "chord",
+      "startMs": 152000,
+      "durationMs": 2000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 750,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1250,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1750,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus2",
+      "lyric": "Wait for me to come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 154000,
+      "durationMs": 2286,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "And if you hurt me"
+    },
+    {
+      "type": "chord",
+      "startMs": 156286,
+      "durationMs": 2286,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "well that's okay baby"
+    },
+    {
+      "type": "chord",
+      "startMs": 158571,
+      "durationMs": 2286,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "Only words bleed"
+    },
+    {
+      "type": "chord",
+      "startMs": 160857,
+      "durationMs": 2286,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "inside these pages"
+    },
+    {
+      "type": "chord",
+      "startMs": 163143,
+      "durationMs": 2286,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "you just hold me"
+    },
+    {
+      "type": "chord",
+      "startMs": 165429,
+      "durationMs": 2286,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "And I won't ever"
+    },
+    {
+      "type": "chord",
+      "startMs": 167714,
+      "durationMs": 2286,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "let you go"
+    },
+    {
+      "type": "chord",
+      "startMs": 170000,
+      "durationMs": 2286,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge"
+    },
+    {
+      "type": "chord",
+      "startMs": 172286,
+      "durationMs": 2286,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 174571,
+      "durationMs": 2286,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 176857,
+      "durationMs": 2286,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 179143,
+      "durationMs": 2286,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 181429,
+      "durationMs": 2286,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 183714,
+      "durationMs": 2286,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 571,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 857,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1429,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1714,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "bridge",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 186000,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Oh you can fit me"
+    },
+    {
+      "type": "chord",
+      "startMs": 188226,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "inside the necklace you got"
+    },
+    {
+      "type": "chord",
+      "startMs": 190452,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "when you were sixteen"
+    },
+    {
+      "type": "chord",
+      "startMs": 192678,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Next to your heartbeat"
+    },
+    {
+      "type": "chord",
+      "startMs": 194904,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "where I should be"
+    },
+    {
+      "type": "chord",
+      "startMs": 197130,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Keep it deep within"
+    },
+    {
+      "type": "chord",
+      "startMs": 199357,
+      "durationMs": 2226,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "your soul"
+    },
+    {
+      "type": "chord",
+      "startMs": 201583,
+      "durationMs": 2226,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3"
+    },
+    {
+      "type": "chord",
+      "startMs": 203809,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "And if you hurt me"
+    },
+    {
+      "type": "chord",
+      "startMs": 206035,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "well that's okay baby"
+    },
+    {
+      "type": "chord",
+      "startMs": 208261,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Only words bleed"
+    },
+    {
+      "type": "chord",
+      "startMs": 210487,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "inside these pages"
+    },
+    {
+      "type": "chord",
+      "startMs": 212713,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "you just hold me"
+    },
+    {
+      "type": "chord",
+      "startMs": 214939,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "I won't ever let you go"
+    },
+    {
+      "type": "chord",
+      "startMs": 217165,
+      "durationMs": 2226,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3"
+    },
+    {
+      "type": "chord",
+      "startMs": 219391,
+      "durationMs": 2226,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "When I'm away I will"
+    },
+    {
+      "type": "chord",
+      "startMs": 221617,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "remember how you kissed me"
+    },
+    {
+      "type": "chord",
+      "startMs": 223843,
+      "durationMs": 2226,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "under the lamppost"
+    },
+    {
+      "type": "chord",
+      "startMs": 226070,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Back on Sixth Street"
+    },
+    {
+      "type": "chord",
+      "startMs": 228296,
+      "durationMs": 2226,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "hearing you whisper"
+    },
+    {
+      "type": "chord",
+      "startMs": 230522,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "through the phone"
+    },
+    {
+      "type": "chord",
+      "startMs": 232748,
+      "durationMs": 2226,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 234974,
+      "durationMs": 2226,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 557,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 835,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1391,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1670,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1948,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "chorus3",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 237200,
+      "durationMs": 1749,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 437,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 656,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1093,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1312,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1530,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "outro",
+      "lyric": "Wait for me to"
+    },
+    {
+      "type": "chord",
+      "startMs": 238949,
+      "durationMs": 1749,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 437,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 656,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1093,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1312,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1530,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "outro",
+      "lyric": "come home"
+    },
+    {
+      "type": "chord",
+      "startMs": 240698,
+      "durationMs": 1749,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 437,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 656,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1093,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1312,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1530,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "outro"
+    },
+    {
+      "type": "chord",
+      "startMs": 242447,
+      "durationMs": 1749,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 437,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 656,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1093,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1312,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1530,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "outro"
+    },
+    {
+      "type": "chord",
+      "startMs": 244196,
+      "durationMs": 1749,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 437,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 656,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1093,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 1312,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1530,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "outro"
+    }
+  ]
+}

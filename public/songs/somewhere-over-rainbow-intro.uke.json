@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "id": "somewhere-over-rainbow-intro",
+  "title": "Somewhere Over the Rainbow (Intro)",
+  "artist": "Practice",
+  "tuning": [
+    "G",
+    "C",
+    "E",
+    "A"
+  ],
+  "bpm": 72,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "durationMs": 32000,
+  "sections": [
+    {
+      "id": "intro",
+      "name": "Intro",
+      "startMs": 0
+    },
+    {
+      "id": "loop",
+      "name": "Loop A",
+      "startMs": 8000
+    }
+  ],
+  "events": [
+    {
+      "type": "chord",
+      "startMs": 0,
+      "durationMs": 4000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 2500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 4000,
+      "durationMs": 4000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 2500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "intro"
+    },
+    {
+      "type": "chord",
+      "startMs": 8000,
+      "durationMs": 4000,
+      "label": "Am",
+      "color": "#C45C8A",
+      "frets": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 2500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "loop"
+    },
+    {
+      "type": "chord",
+      "startMs": 12000,
+      "durationMs": 4000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 2500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ],
+      "sectionId": "loop"
+    },
+    {
+      "type": "chord",
+      "startMs": 16000,
+      "durationMs": 4000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 2500,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ]
+    },
+    {
+      "type": "chord",
+      "startMs": 20000,
+      "durationMs": 4000,
+      "label": "G",
+      "color": "#4A7BC8",
+      "frets": [
+        0,
+        2,
+        3,
+        2
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "up"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "down"
+        }
+      ]
+    },
+    {
+      "type": "chord",
+      "startMs": 24000,
+      "durationMs": 4000,
+      "label": "F",
+      "color": "#E07A3D",
+      "frets": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 1000,
+          "direction": "mute"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 3000,
+          "direction": "up"
+        }
+      ]
+    },
+    {
+      "type": "chord",
+      "startMs": 28000,
+      "durationMs": 4000,
+      "label": "C",
+      "color": "#3D9B6E",
+      "frets": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "strums": [
+        {
+          "offsetMs": 0,
+          "direction": "down"
+        },
+        {
+          "offsetMs": 2000,
+          "direction": "down"
+        }
+      ]
+    }
+  ]
+}
